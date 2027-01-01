@@ -1,0 +1,31 @@
+{
+    "name":  "dsh-full-skill-pack",
+    "version":  "1.0.5",
+    "description":  "469 个 DSH 技能的集合：覆盖 Web 漏洞利用、渗透侦察、内网/AD 提权、二进制逆向与 Fuzzing、密码/取证/Web3、安全工具说明、红队作战流程、通用开发与分析 8 大方向。",
+    "type":  "module",
+    "main":  "index.js",
+    "exports":  {
+                    ".":  "./index.js",
+                    "./locale/*.json":  "./locale/*.json",
+                    "./package.json":  "./package.json"
+                },
+    "files":  [
+                  "index.js",
+                  "cordis.patch.yml",
+                  "catalog.json",
+                  "skills",
+                  "toggle-skillpack.ps1",
+                  "README.md",
+                  "locale",
+                  "docs"
+              ],
+    "engines":  {
+                    "node":  "\u003e=22"
+                },
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           }
+            },
+    "license":  "MIT"
+}

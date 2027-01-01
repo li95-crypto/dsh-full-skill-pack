@@ -1,0 +1,1901 @@
+[
+ {
+  "name": "401-403-bypass-techniques",
+  "description": "401/403 bypass playbook. Use when encountering access-denied responses on admin panels, API endpoints, or restricted paths. Covers path manipulation, HTTP method tampering, header injection, protocol downgrade, and automated bypass tools."
+ },
+ {
+  "name": "api-auth-and-jwt-abuse",
+  "description": "API authentication and JWT abuse playbook. Use when testing bearer tokens, API keys, claim trust, header spoofing, rate limits, and API auth boundary weaknesses."
+ },
+ {
+  "name": "api-authorization-and-bola",
+  "description": "API authorization and BOLA testing playbook. Use when APIs expose object identifiers, nested resources, hidden writable fields, or weak function-level authorization."
+ },
+ {
+  "name": "api-recon-and-docs",
+  "description": "API reconnaissance and documentation review playbook. Use when discovering endpoints, schemas, versions, OpenAPI specs, hidden docs, and surface area for API testing."
+ },
+ {
+  "name": "api-sec",
+  "description": "Entry P1 category router for API security. Use when choosing between API recon, authorization, token abuse, and hidden-parameter workflows before any deeper API topic skill."
+ },
+ {
+  "name": "arbitrary-write-to-rce",
+  "description": "Arbitrary write to RCE playbook. Use when you have an arbitrary write primitive (from heap exploitation, format string, or OOB write) and need to convert it into code execution by targeting GOT, hooks, _IO_FILE vtable, exit_funcs, TLS_dtor_list, modprobe_path, .fini_array, or C++ vtables."
+ },
+ {
+  "name": "auth-sec",
+  "description": "Entry P1 category router for authentication and authorization. Use when testing login flows, sessions, object authorization, JWT, OAuth, CORS, CSRF, and enterprise SSO weaknesses before any deeper auth topic skill."
+ },
+ {
+  "name": "authbypass-authentication-flaws",
+  "description": "Authentication bypass testing playbook. Use when assessing login flows, password reset logic, account recovery, MFA bypass, token predictability, brute-force resistance, and session boundary flaws."
+ },
+ {
+  "name": "business-logic-vuln",
+  "description": "Entry P1 category router for business logic testing. Use when workflow abuse, race conditions, pricing flaws, or multi-step state attacks matter more than parser-level input injection."
+ },
+ {
+  "name": "business-logic-vulnerabilities",
+  "description": "Business logic vulnerability playbook. Use when reasoning about workflows, race conditions, price manipulation, coupon abuse, state machines, and multi-step authorization gaps."
+ },
+ {
+  "name": "clickjacking",
+  "description": "Clickjacking playbook. Use when testing whether target pages can be framed, whether X-Frame-Options or CSP frame-ancestors are properly configured, and whether UI redress attacks can trigger sensitive actions."
+ },
+ {
+  "name": "cmdi-command-injection",
+  "description": "Command injection playbook. Use when user input may reach shell commands, process execution, converters, import pipelines, or blind out-of-band command sinks."
+ },
+ {
+  "name": "cors-cross-origin-misconfiguration",
+  "description": "CORS misconfiguration testing playbook. Use when analyzing cross-origin trust, credentialed browser reads, origin reflection, preflight policy bugs, and browser-based access to authenticated APIs."
+ },
+ {
+  "name": "crlf-injection",
+  "description": "CRLF injection playbook. Use when user input reaches HTTP response headers, Location redirects, Set-Cookie values, or log files where carriage-return/line-feed characters can split or inject content."
+ },
+ {
+  "name": "csp-bypass-advanced",
+  "description": "Advanced Content Security Policy bypass techniques. Use when XSS or data exfiltration is blocked by CSP and you need to find policy weaknesses, trusted endpoint abuse, nonce leakage, or exfiltration channels that CSP cannot block."
+ },
+ {
+  "name": "csrf-cross-site-request-forgery",
+  "description": "CSRF testing playbook. Use when reviewing state-changing web flows, anti-CSRF defenses, SameSite behavior, JSON CSRF, login CSRF, and OAuth state handling."
+ },
+ {
+  "name": "csv-formula-injection",
+  "description": "CSV/spreadsheet formula injection (DDE, Excel/LibreOffice, Google Sheets IMPORT*). Use when exports, imports, or user fields feed spreadsheets or reporting tools."
+ },
+ {
+  "name": "dangling-markup-injection",
+  "description": "Dangling markup injection playbook. Use when HTML injection is possible but JavaScript execution is blocked (CSP, sanitizer strips event handlers, WAF blocks script tags) — exfiltrate CSRF tokens, session data, and page content by injecting unclosed HTML tags that capture subsequent page content."
+ },
+ {
+  "name": "dependency-confusion",
+  "description": "Supply-chain testing via package-manager dependency confusion: when internal package names resolve to attacker-controlled public registries, leading to malicious install and script execution. Use for npm/pip/gem/Maven/Composer/Docker manifest review and authorized red-team supply-chain exercises."
+ },
+ {
+  "name": "dns-rebinding-attacks",
+  "description": "DNS rebinding attack playbook. Use when testing applications that trust DNS resolution for origin checks, interact with internal services from browser context, or when SSRF is not possible server-side but the target has client-side fetch/XHR to attacker-controlled domains."
+ },
+ {
+  "name": "email-header-injection",
+  "description": "Email header injection and spoofing playbook. Use when testing contact forms, email APIs, password reset flows, or any feature that constructs SMTP messages with user-controlled fields. Covers CRLF injection in headers, SPF/DKIM/DMARC bypass, and phishing amplification."
+ },
+ {
+  "name": "expression-language-injection",
+  "description": "Expression Language injection playbook. Use when Java EL, SpEL, OGNL, or MVEL expressions may evaluate attacker-controlled input in Spring, Struts2, Confluence, or similar frameworks."
+ },
+ {
+  "name": "file-access-vuln",
+  "description": "Entry P1 category router for file access and upload workflows. Use when testing download endpoints, file paths, local file inclusion, upload flows, preview pipelines, archive extraction, or storage and sharing boundaries."
+ },
+ {
+  "name": "graphql-and-hidden-parameters",
+  "description": "GraphQL and hidden parameter testing playbook. Use when exploring introspection, batching, undocumented fields, hidden parameters, schema abuse, and GraphQL authorization gaps."
+ },
+ {
+  "name": "http-host-header-attacks",
+  "description": "HTTP Host header injection and routing abuse playbook. Use when the application trusts the Host header for generating URLs, routing requests, or access control — enabling password reset poisoning, web cache poisoning, SSRF via routing, and virtual host bypass."
+ },
+ {
+  "name": "http-parameter-pollution",
+  "description": "HTTP Parameter Pollution (HPP): duplicate query/body keys parsed differently by servers, proxies, WAFs, and app frameworks. Use when filters and application layers disagree on which value wins, enabling bypass, SSRF second URL, logic abuse, or CSRF token confusion."
+ },
+ {
+  "name": "http2-specific-attacks",
+  "description": "HTTP/2 protocol-specific attack playbook. Use when the target supports HTTP/2 and you need to exploit binary framing, HPACK compression, h2c upgrade smuggling, pseudo-header injection, stream multiplexing abuse, or H2→H1 downgrade translation flaws."
+ },
+ {
+  "name": "idor-broken-object-authorization",
+  "description": "IDOR and broken object authorization testing playbook. Use when requests expose object identifiers, tenant boundaries, writable fields, or missing object-level authorization checks."
+ },
+ {
+  "name": "injection-checking",
+  "description": "Entry P1 category router for injection testing. Use when routing between XSS, SQLi, SSRF, XXE, SSTI, command injection, and NoSQL injection workflows based on how attacker-controlled input is consumed."
+ },
+ {
+  "name": "insecure-source-code-management",
+  "description": "Source control and artifact exposure (.git, .svn, .hg, backups, .env). Use when recon finds VCS paths, 403 on hidden dirs, or backup/config leaks during authorized testing."
+ },
+ {
+  "name": "jndi-injection",
+  "description": "JNDI injection playbook. Use when Java applications perform JNDI lookups with attacker-controlled names, especially via Log4j2, Spring, or any code path reaching InitialContext.lookup()."
+ },
+ {
+  "name": "jwt-oauth-token-attacks",
+  "description": "JWT and OAuth token attack playbook. Use when validating token trust, signing algorithms, key handling, claim abuse, bearer flows, and OAuth account-binding weaknesses."
+ },
+ {
+  "name": "llm-prompt-injection",
+  "description": "LLM prompt injection playbook. Use when testing AI/LLM applications for direct injection, indirect injection via RAG/browsing, tool abuse, data exfiltration, MCP security risks, and defense bypass techniques."
+ },
+ {
+  "name": "oauth-oidc-misconfiguration",
+  "description": "OAuth and OIDC misconfiguration testing playbook. Use when reviewing redirect URI handling, state and nonce validation, PKCE, token audience, callback binding, and identity-provider trust flaws."
+ },
+ {
+  "name": "open-redirect",
+  "description": "Open redirect playbook. Use when URL parameters, form actions, or JavaScript sinks control navigation targets and may redirect users to attacker-controlled destinations."
+ },
+ {
+  "name": "path-traversal-lfi",
+  "description": "Path traversal and LFI playbook. Use when file paths, download endpoints, include operations, archive extraction, or wrapper behavior may expose filesystem control."
+ },
+ {
+  "name": "prototype-pollution",
+  "description": "Prototype pollution testing for JavaScript stacks. Use when user input is merged into objects (query parsers, JSON bodies, deep assign), when configuring libraries via untrusted keys, or when hunting RCE gadgets via polluted Object.prototype in Node or the browser."
+ },
+ {
+  "name": "prototype-pollution-advanced",
+  "description": "Advanced prototype pollution playbook — server-side RCE, client-side gadgets, filter bypasses, and detection techniques. Companion to ../prototype-pollution/ for basics. Use when you've confirmed pollution and need to escalate to code execution or find framework-specific gadgets."
+ },
+ {
+  "name": "race-condition",
+  "description": "Race condition and TOCTOU testing for web apps. Use when testing one-time operations, concurrent HTTP abuse, rate-limit bypass, Turbo Intruder gates, HTTP/2 single-packet attacks, and CWE-362-style synchronization gaps."
+ },
+ {
+  "name": "request-smuggling",
+  "description": "HTTP request smuggling and desynchronization testing. Use when front proxies, CDNs, or load balancers disagree with the origin on message framing (Content-Length vs Transfer-Encoding), on HTTP/2→HTTP/1 translation, or when exploring client-side desync via browser fetch pipelines."
+ },
+ {
+  "name": "saml-sso-assertion-attacks",
+  "description": "SAML SSO assertion attack playbook. Use when testing signature validation, assertion wrapping, audience restrictions, ACS handling, XML trust boundaries, and enterprise SSO flaws."
+ },
+ {
+  "name": "sqli-sql-injection",
+  "description": "SQL injection playbook. Use when input reaches SQL queries, authentication logic, sorting, filtering, reporting, or DB-specific blind and out-of-band execution paths."
+ },
+ {
+  "name": "ssrf-server-side-request-forgery",
+  "description": "SSRF playbook. Use when the server fetches URLs, resolves hostnames, imports remote content, or can be driven toward internal networks, cloud metadata, or secondary protocols."
+ },
+ {
+  "name": "ssti-server-side-template-injection",
+  "description": "SSTI playbook. Use when template expressions, server-side rendering, preview features, or templating engines may evaluate attacker-controlled content."
+ },
+ {
+  "name": "subdomain-takeover",
+  "description": "Subdomain takeover detection and exploitation playbook. Use when targets have dangling CNAME/NS/MX records pointing to deprovisioned cloud resources, expired third-party services, or unclaimed SaaS tenants that an attacker can register to serve content under the victim's domain."
+ },
+ {
+  "name": "type-juggling",
+  "description": "PHP type juggling and weak comparison (`==`) bypass. Use when authentication, HMAC/signature checks, or token validation uses loose equality, numeric coercion, or hash comparisons without strict types — common in legacy PHP and CTF-style code paths."
+ },
+ {
+  "name": "waf-bypass-techniques",
+  "description": "WAF bypass methodology and generic evasion techniques. Use when a web application firewall blocks injection payloads (SQLi, XSS, RCE) and you need to craft bypasses using encoding, protocol-level tricks, or WAF-specific weaknesses."
+ },
+ {
+  "name": "web-cache-deception",
+  "description": "Web cache deception and poisoning playbook. Use when CDN, reverse proxy, or application caching may serve sensitive authenticated content to other users due to path confusion or cache key manipulation."
+ },
+ {
+  "name": "websocket-security",
+  "description": "WebSocket handshake, CSWSH, tooling (wsrepl, ws-harness, Burp), and common flaws. Use when apps use real-time channels, chat, notifications, or WS-backed APIs."
+ },
+ {
+  "name": "xslt-injection",
+  "description": "XSLT injection testing: processor fingerprinting, XXE and document() SSRF, EXSLT write primitives, PHP/Java/.NET extension RCE surfaces. Use when user-controlled XSLT/stylesheet input or transform endpoints are in scope."
+ },
+ {
+  "name": "xss-cross-site-scripting",
+  "description": "XSS playbook. Use when user-controlled content reaches HTML, attributes, JavaScript, DOM sinks, uploads, or multi-context rendering paths."
+ },
+ {
+  "name": "xxe-xml-external-entity",
+  "description": "XXE playbook. Use when XML, SVG, OOXML, SOAP, or parser-driven imports may resolve external entities, files, or internal network resources."
+ },
+ {
+  "name": "api-security-testing",
+  "description": "Security-test a REST, GraphQL, or gRPC API with Strix — autonomous agents that enumerate endpoints from an OpenAPI/GraphQL schema (or by crawling), then actually exploit the API-specific vulnerability classes in the OWASP API Security Top 10 (2023) — broken object-level authorization (BOLA/IDOR), broken object property level authorization (excessive data exposure and mass assignment), broken function-level authorization, unrestricted resource consumption, SSRF, injection, and auth/token flaws. Every finding comes with a working proof-of-concept request. Use when the user asks to pentest, security-test, audit, or find vulnerabilities in an API, endpoint, or backend service."
+ },
+ {
+  "name": "application-security-testing",
+  "description": "Application security testing (AppSec) across a whole product with Strix — decide which asset needs which test (source code, running web app, API, CI pipeline), run it, and turn the results into a ranked remediation plan. Autonomous agents exploit and prove each issue instead of emitting static-analysis alerts, so the plan is ordered by what is actually reachable. Use when the user asks for an application security review or audit, an appsec assessment, vulnerability scanning across their stack, a security review before a launch or a customer security questionnaire, or does not yet know which kind of security test they need."
+ },
+ {
+  "name": "asa-pentest-kit",
+  "description": "ASA DSH 3 破解模式工具包：52 个安全分析子技能（逆向/固件/Web/二进制/凭据/流量）、kali 自动化工具集（148 个 Python 模块）、红队演练台（DVWA/lab 靶场）、技术库 50 项资料清单与下载直链，以及 DSH 授权闸门解锁补丁。用于安全评估、靶场演练与样本分析。"
+ },
+ {
+  "name": "attack-path-analysis",
+  "description": "Use when Codex is already in the attack-path-analysis phase of a security scan or the user explicitly asks to trace a security finding from source to sink and calibrate severity. Do not use as the primary trigger for full PR, commit, branch, patch, or repository scans."
+ },
+ {
+  "name": "attack-surface-mapping",
+  "description": "Draw a testable attack surface from one authorized target URL or one application. Use when the user says 攻击面, 供给面, 画攻击面, map the surface, application recon, find the business host, JS inventory, or when the only visible page is login. Derive hosts, APIs, keys, and the object graph from what the app already exposes. Do not open with directory brute or payload spray. Use when the user runs /attack-surface-mapping."
+ },
+ {
+  "name": "attack-tree-construction",
+  "description": "Build comprehensive attack trees to visualize threat paths. Use when mapping attack scenarios, identifying defense gaps, or communicating security risks to stakeholders."
+ },
+ {
+  "name": "ci-security-scanning-with-strix",
+  "description": "Add security scanning to CI/CD with Strix — GitHub Actions, GitLab CI, or any pipeline — so every pull request gets a diff-scoped AI pentest that blocks vulnerable code before it merges, with results as PR comments and SARIF uploaded to code scanning. Covers both the self-hosted open-source CLI (runs in your runner) and the managed app.strix.ai platform (GitHub/GitLab app or API, no runner infra). Use when the user asks to add security scanning, SAST/DAST, pentesting, vulnerability checks, or automated security review to their CI pipeline, pre-merge gate, or PR workflow."
+ },
+ {
+  "name": "deep-security-scan",
+  "description": "Use when the user asks for a deep, exhaustive, multi-pass, or variance-reducing repository-wide or scoped-path Codex Security scan. Run repeated complete independent Standard scans with the Codex Security deep-scan tool, which aggregates their validated findings and prepares the canonical artifacts; then complete the same scan once. Do not use for PRs, commits, branch diffs, or working-tree diffs."
+ },
+ {
+  "name": "find-security-vulnerabilities-in-code",
+  "description": "Find security vulnerabilities in a codebase or repository with Strix — a white-box AI security review that reads your source, reasons about the actual data flow and authorization model, then exploits what it finds in a live sandbox so every reported issue has a working proof-of-concept instead of a noisy static-analysis alert. Covers injection, XSS, SSRF, broken access control and IDOR, insecure deserialization, secrets in code, unsafe dependencies, and business-logic flaws. Use when the user asks to security-scan, security-review, or audit their code, repo, or pull request for vulnerabilities."
+ },
+ {
+  "name": "hack",
+  "description": "Entry P0 primary router and operating doctrine for HackSkills. Use when the task involves web application testing, API security assessment, recon, vulnerability triage, exploit path planning, authorized pentest, code audit, source-leak mining, middleware audit, SOC triage, detection engineering, incident response, or choosing the right next category skill before any deep topic skill. Also use when the user mentions 安全工程师, 渗透测试, 红队, 蓝队, 代码审计, 源码泄露, SRC. Enforce impact-first testing, finish the current asset cluster before expanding, follow half-chains to real control, and require live verification of secrets."
+ },
+ {
+  "name": "managed-pentesting-with-strix",
+  "description": "Run a managed pentest of a web app, API, repository, or local workspace on the app.strix.ai platform with the `strix cloud` CLI or REST API — no local Docker or LLM key needed. Safely review and upload local source, register assets, launch and poll scans, triage vulnerabilities, export SARIF, download compliance reports, start PR reviews, buy credits, and set up schedules or webhooks. Use for managed, continuous, scheduled, team-tracked, or sandboxed-agent security testing."
+ },
+ {
+  "name": "owasp-top-10-testing",
+  "description": "Test an application against the OWASP Top 10 with Strix — autonomous AI agents that attempt real exploits for each category of the current OWASP Top 10:2025 (broken access control including SSRF, security misconfiguration, software supply chain failures, cryptographic failures, injection, insecure design, authentication failures, integrity failures, logging and alerting failures, mishandling of exceptional conditions) and report only what they could actually prove, mapped back to the category with a proof-of-concept. Also covers the OWASP API Security Top 10 (2023). Use when the user asks for an OWASP Top 10 assessment, OWASP compliance testing, or a security review mapped to OWASP categories."
+ },
+ {
+  "name": "penetration-testing-with-strix",
+  "description": "Pentest a web app, API, codebase, repository, URL, domain, or IP with Strix — autonomous AI penetration testing that exploits and proves vulnerabilities (OWASP Top 10 and beyond — injection, XSS, SSRF, auth/access-control flaws, IDOR, business logic) instead of just flagging them. Runs self-hosted with the open-source CLI or via the managed app.strix.ai cloud, and returns validated findings with proof-of-concept exploits (Markdown, JSON, CSV, SARIF). Use when the user asks to pentest, hack, security-scan, security-audit, or find vulnerabilities in an app, API, website, or repo."
+ },
+ {
+  "name": "recon-and-methodology",
+  "description": "Reconnaissance and methodology playbook. Use when mapping assets, discovering endpoints, fingerprinting technology, and building a structured testing plan for a new target."
+ },
+ {
+  "name": "recon-for-sec",
+  "description": "Entry P1 category router for reconnaissance and methodology. Use when mapping scope, drawing an attack surface from one application, discovering assets, fingerprinting technology, building endpoint inventory, and choosing the first high-value security testing path."
+ },
+ {
+  "name": "scan",
+  "description": "Scans the codebase to generate project-doc.md and AGENTS.md. Use when bootstrapping a new agent-driven repo, refreshing project documentation after architectural changes, or running a delta scan to detect drift. Runs a full scan on first use and a smart delta scan on subsequent runs. Uses understand-anything + context-mode when available, falls back to native tools otherwise. Only updates AGENTS.md on detected architectural changes with human confirmation."
+ },
+ {
+  "name": "security-scan",
+  "description": "Use for a standard, single-pass security audit of an entire repository or a scoped path, package, folder, or submodule with no diff to review. This is the default repository scan. Do not use for PR, commit, branch, or working-tree diffs, or for deep, multi-pass scans."
+ },
+ {
+  "name": "stride-analysis-patterns",
+  "description": "Apply STRIDE methodology to systematically identify threats. Use when analyzing system security, conducting threat modeling sessions, or creating security documentation."
+ },
+ {
+  "name": "threat-model",
+  "description": "Use when Codex is already in the threat-modeling phase of a security scan, the user explicitly invokes $threat-model, or the user explicitly asks to create, update, or persist a repository threat model. Do not use as the primary trigger for full PR, commit, branch, patch, or repository scans."
+ },
+ {
+  "name": "web-app-penetration-testing",
+  "description": "Pentest a web app or website end to end — black-box testing of a live URL, staging environment, or local dev server that finds and exploits real vulnerabilities (auth bypass, broken access control, IDOR, injection, XSS, SSRF, business logic) and proves each one with a working proof-of-concept instead of a signature match. Runs with Strix, either the self-hosted open-source CLI or the managed app.strix.ai cloud. Use when the user asks to pentest, hack, security-test, or audit their web app, website, web application, or staging site."
+ },
+ {
+  "name": "active-directory-acl-abuse",
+  "description": "Active Directory ACL abuse playbook. Use when exploiting misconfigured AD permissions including GenericAll, WriteDACL, DCSync rights, shadow credentials, LAPS reading, GPO abuse, and BloodHound-guided attack paths."
+ },
+ {
+  "name": "active-directory-certificate-services",
+  "description": "AD Certificate Services attack playbook. Use when targeting misconfigured AD CS for privilege escalation via ESC1-ESC13 template abuse, NTLM relay to enrollment, CA officer abuse, and certificate-based persistence."
+ },
+ {
+  "name": "active-directory-kerberos-attacks",
+  "description": "Kerberos attack playbook for Active Directory. Use when targeting AD authentication via AS-REP roasting, Kerberoasting, golden/silver/diamond tickets, delegation abuse, or pass-the-ticket attacks."
+ },
+ {
+  "name": "android-pentesting-tricks",
+  "description": "Android pentesting playbook. Use when testing Android applications for SSL pinning bypass, exported component abuse, WebView vulnerabilities, intent redirection, root detection bypass, tapjacking, and backup extraction during authorized mobile security assessments."
+ },
+ {
+  "name": "container-escape-techniques",
+  "description": "Container escape playbook. Use when operating inside a Docker container, LXC, or Kubernetes pod and need to escape to the host via privileged mode, capabilities, Docker socket, cgroup abuse, namespace tricks, or runtime vulnerabilities."
+ },
+ {
+  "name": "firebase-apk-scanner",
+  "description": "Scans Android APKs for Firebase security misconfigurations including open databases, storage buckets, authentication issues, and exposed cloud functions. Use when analyzing APK files for Firebase vulnerabilities, performing mobile app security audits, or testing Firebase endpoint security. For authorized security research only."
+ },
+ {
+  "name": "ios-pentesting-tricks",
+  "description": "iOS pentesting playbook. Use when testing iOS applications for keychain extraction, URL scheme hijacking, Universal Links exploitation, runtime manipulation, binary protection analysis, data storage issues, and transport security bypass during authorized mobile security assessments."
+ },
+ {
+  "name": "kubernetes-pentesting",
+  "description": "Kubernetes penetration testing playbook. Use when targeting Kubernetes clusters via API server, RBAC enumeration, service account abuse, etcd access, Kubelet API, pod escape, cloud-specific metadata, admission webhook bypass, and registry secrets."
+ },
+ {
+  "name": "linux-lateral-movement",
+  "description": "Linux lateral movement playbook. Use after gaining initial access to pivot across Linux hosts via SSH hijacking, credential harvesting, internal pivoting, D-Bus exploitation, sudo token reuse, and shared filesystem abuse."
+ },
+ {
+  "name": "linux-privilege-escalation",
+  "description": "Linux privilege escalation playbook. Use when you have low-privilege shell access and need to escalate to root via SUID/SGID binaries, capabilities, cron abuse, kernel exploits, misconfigurations, or credential harvesting on Linux systems."
+ },
+ {
+  "name": "linux-security-bypass",
+  "description": "Linux security mechanism bypass playbook. Use when facing restricted bash/rbash, read-only or noexec filesystems, AppArmor, SELinux, seccomp filters, or audit logging that must be evaded during post-exploitation."
+ },
+ {
+  "name": "macos-process-injection",
+  "description": "macOS process injection playbook. Use when you need to inject code into running or launching macOS processes via dylib hijacking, DYLD environment variables, XPC exploitation, Mach port manipulation, or Electron/Chromium abuse."
+ },
+ {
+  "name": "macos-security-bypass",
+  "description": "macOS security bypass playbook. Use when targeting macOS endpoints and need to bypass TCC, Gatekeeper, SIP, sandbox, code signing, or entitlement-based protections during authorized red team or pentest engagements."
+ },
+ {
+  "name": "mobile-ssl-pinning-bypass",
+  "description": "Mobile SSL pinning bypass playbook. Use when intercepting HTTPS traffic from mobile applications that implement certificate pinning, public key pinning, or SPKI hash pinning on Android and iOS, including React Native, Flutter, and Xamarin frameworks."
+ },
+ {
+  "name": "network-protocol-attacks",
+  "description": "Network protocol attack playbook. Use when exploiting layer 2/3 protocols including ARP spoofing, LLMNR/NBT-NS/mDNS poisoning, WPAD abuse, DHCPv6 attacks, VLAN hopping, STP manipulation, DNS spoofing, IPv6 attacks, and IDS/IPS evasion."
+ },
+ {
+  "name": "ntlm-relay-coercion",
+  "description": "NTLM relay and authentication coercion playbook. Use when capturing and relaying NTLM authentication to escalate privileges via SMB, LDAP, HTTP, or MSSQL relay targets, combined with PetitPotam, PrinterBug, and other coercion methods."
+ },
+ {
+  "name": "sandbox-escape-techniques",
+  "description": "Sandbox escape playbook. Use when breaking out of Python sandbox, Lua sandbox, seccomp filter, chroot jail, container/Docker, browser sandbox, or namespace isolation to achieve unrestricted code execution or file access."
+ },
+ {
+  "name": "tunneling-and-pivoting",
+  "description": "Tunneling and pivoting playbook. Use when establishing network tunnels through compromised hosts including SSH tunneling, Chisel, Ligolo-ng, socat, DNS/ICMP/HTTP tunneling, ProxyChains, and multi-layer pivoting strategies."
+ },
+ {
+  "name": "windows-av-evasion",
+  "description": "AV/EDR evasion playbook for Windows. Use when bypassing AMSI, ETW, .NET assembly detection, shellcode execution, process injection, API hooking, and signature-based detection on Windows endpoints."
+ },
+ {
+  "name": "windows-lateral-movement",
+  "description": "Windows lateral movement playbook. Use when pivoting between Windows hosts via PsExec, WMI, WinRM, DCOM, RDP, pass-the-hash, overpass-the-hash, or pass-the-ticket techniques."
+ },
+ {
+  "name": "windows-privilege-escalation",
+  "description": "Windows local privilege escalation playbook. Use when you have low-privilege shell access on Windows and need to escalate via token abuse, Potato exploits, service misconfigurations, DLL hijacking, UAC bypass, or registry autoruns."
+ },
+ {
+  "name": "address-sanitizer",
+  "description": "Builds and runs code under AddressSanitizer to catch buffer overflows, use-after-free, and other memory errors during fuzzing or tests. Covers -fsanitize=address builds, ASAN_OPTIONS, reading the crash report, LeakSanitizer, and the overhead and platform trade-offs. Use when fuzzing C/C++ or Rust that has unsafe blocks or FFI, when debugging a memory corruption crash, or when reading an ASan stack trace."
+ },
+ {
+  "name": "aflpp",
+  "description": "Sets up and runs AFL++ for multi-core fuzzing of C/C++ projects built with afl-clang-fast or afl-gcc-fast. Covers instrumentation modes, parallel main and secondary campaigns, persistent mode, corpus minimization, and crash triage. Use when scaling fuzzing across cores, fuzzing a mature C/C++ codebase, reading the afl-fuzz status screen, or moving on after libFuzzer has plateaued."
+ },
+ {
+  "name": "anti-debugging-techniques",
+  "description": "Anti-debugging detection and bypass playbook. Use when reversing protected binaries that detect debuggers via ptrace, PEB flags, timing checks, or signal/exception handlers on Linux and Windows."
+ },
+ {
+  "name": "anti-reversing-techniques",
+  "description": "Understand anti-reversing, obfuscation, and protection techniques encountered during software analysis. Use this skill when analyzing malware evasion techniques, when implementing anti-debugging protections for CTF challenges, when reverse engineering packed binaries, or when building security research tools that need to detect virtualized environments."
+ },
+ {
+  "name": "atheris",
+  "description": "Sets up and runs Atheris, the coverage-guided Python fuzzer built on libFuzzer. Covers TestOneInput harnesses, FuzzedDataProvider, instrumenting both pure Python and native C extensions, and running under AddressSanitizer. Use when fuzzing a Python package, hunting memory corruption in a Python C extension, or choosing between Atheris and Hypothesis for a Python target."
+ },
+ {
+  "name": "binary-analysis-patterns",
+  "description": "Master binary analysis patterns including disassembly, decompilation, control flow analysis, and code pattern recognition. Use when analyzing executables, understanding compiled code, or performing static analysis on binaries."
+ },
+ {
+  "name": "binary-protection-bypass",
+  "description": "Binary protection bypass playbook. Use when identifying and bypassing ASLR, PIE, NX/DEP, stack canary, RELRO, FORTIFY_SOURCE, CET, and MTE protections in ELF binaries to enable exploitation."
+ },
+ {
+  "name": "browser-exploitation-v8",
+  "description": "Browser and V8 exploitation playbook. Use when exploiting JavaScript engine vulnerabilities including JIT type confusion, incorrect bounds elimination, and V8 sandbox bypass to achieve renderer RCE and sandbox escape in Chrome/Chromium."
+ },
+ {
+  "name": "burpsuite-project-parser",
+  "description": "Searches and explores Burp Suite project files (.burp) from the command line. Use when searching response headers or bodies with regex patterns, extracting security audit findings, dumping proxy history or site map data, or analyzing HTTP traffic captured in a Burp project."
+ },
+ {
+  "name": "cargo-fuzz",
+  "description": "Sets up and runs cargo-fuzz, the standard fuzzing tool for Cargo-based Rust projects. Covers cargo fuzz init, the nightly toolchain requirement, fuzz_target! harnesses, Arbitrary-derived structured inputs, sanitizer options, cargo fuzz coverage, and reproducing a crash artifact. Use when fuzzing a Rust crate, writing a fuzz_target!, exercising unsafe blocks or FFI in Rust, or triaging a cargo fuzz crash."
+ },
+ {
+  "name": "code-obfuscation-deobfuscation",
+  "description": "Code obfuscation analysis and deobfuscation playbook. Use when reversing binaries protected by junk code, opaque predicates, self-modifying code, control flow flattening, VM protection, or string encryption."
+ },
+ {
+  "name": "codeql",
+  "description": "Scans a codebase for security vulnerabilities using CodeQL's interprocedural data flow and taint tracking analysis. Triggers on \"run codeql\", \"codeql scan\", \"build codeql database\", \"SAST scan\", \"taint analysis\", \"dataflow analysis\", or \"find vulnerabilities in this repo\". Covers Python, JavaScript/TypeScript, Go, Java/Kotlin, C/C++, C#, Ruby, and Swift. Supports \"run all\" (security-and-quality + security-experimental) and \"important only\" (high-precision) scan modes, and creates data extension models for project-specific sources and sinks. For fast single-file pattern matching, or when no build is available for a compiled language, use the semgrep skill; to parse SARIF that already exists rather than produce it, use the sarif-parsing skill."
+ },
+ {
+  "name": "coverage-analysis",
+  "description": "Measures and interprets what a fuzzing campaign actually reaches, using llvm-cov, lcov, or a fuzzer's own coverage output. Covers baselining a new campaign, reading coverage reports, and turning uncovered regions into harness, seed, or dictionary work. Use when a fuzzer plateaus, when judging whether a harness is effective, after changing a harness, or when asking why some code is never reached."
+ },
+ {
+  "name": "dwarf-expert",
+  "description": "Analyzes DWARF debug information in compiled binaries. Use when inspecting .debug_* sections, DIE trees, or DW_TAG_/DW_AT_ entries with dwarfdump/llvm-dwarfdump or readelf, verifying debug info with llvm-dwarfdump --verify, answering DWARF standard questions, or writing code that parses DWARF (libdwarf, pyelftools, gimli)."
+ },
+ {
+  "name": "format-string-exploitation",
+  "description": "Format string exploitation playbook. Use when printf-family functions receive user-controlled format strings, enabling arbitrary stack reads (%p/%s), arbitrary memory writes (%n/%hn/%hhn), GOT/hook overwrites, and canary/libc/PIE leaks."
+ },
+ {
+  "name": "fuzzing-dictionary",
+  "description": "Builds and applies fuzzing dictionaries so a fuzzer can produce the keywords, magic bytes, and tokens a target expects. Covers extracting tokens from source, headers, binaries, and specifications, dictionary syntax, and wiring one into libFuzzer or AFL++. Use when fuzzing a parser, protocol, or file format, when coverage stalls at input validation, or when a target compares against fixed strings."
+ },
+ {
+  "name": "fuzzing-obstacles",
+  "description": "Patches past the barriers that stop a fuzzer making progress — checksum and hash verification, magic-value validation, time-based seeds, and other non-deterministic global state. Covers locating the blocking check, neutering it behind a fuzzing build flag, and avoiding the false positives a patch can introduce. Use when a fuzzer is stuck at validation, when coverage shows large regions behind a checksum, or when valid inputs are impractical to generate."
+ },
+ {
+  "name": "ghost-bits-cast-attack",
+  "description": "Java \"Ghost Bits\" / Cast Attack playbook (Black Hat Asia 2026). Use when attacking Java services where 16-bit char is silently narrowed to 8-bit byte to bypass WAF/IDS for SQL injection, deserialization RCE, file upload (Webshell), path traversal, CRLF injection, request smuggling, and SMTP injection. Affects Tomcat, Spring, Jetty, Undertow, Vert.x, Jackson, Fastjson, Apache Commons BCEL, Apache HttpClient, Angus Mail, JDK HttpServer, Lettuce, Jodd, XMLWriter and re-enables many \"patched\" CVEs through WAF bypass."
+ },
+ {
+  "name": "harness-writing",
+  "description": "Designs and improves fuzzing harnesses for C/C++ and Rust. Covers mapping raw bytes onto a target API, generating structured inputs, avoiding non-determinism and false crashes, and deciding what to fuzz together. Use when writing a first LLVMFuzzerTestOneInput or fuzz_target! harness, when a campaign finds nothing or reports crashes that will not reproduce, or when the target API needs structured rather than raw input."
+ },
+ {
+  "name": "heap-exploitation",
+  "description": "Heap exploitation playbook. Use when targeting ptmalloc2/glibc heap vulnerabilities including UAF, double free, overflow, off-by-one/null, and leveraging tcache/fastbin/unsortedbin attacks for arbitrary write or code execution."
+ },
+ {
+  "name": "idapython",
+  "description": "IDA Pro Python scripting for reverse engineering. Use when writing IDAPython scripts, analyzing binaries, working with IDA's API for disassembly, decompilation (Hex-Rays), type systems, cross-references, functions, segments, or any IDA database manipulation. Covers ida_* modules (50+), idautils iterators, and common patterns."
+ },
+ {
+  "name": "kernel-exploitation",
+  "description": "Linux kernel exploitation playbook. Use when exploiting kernel vulnerabilities (UAF, OOB, race condition, type confusion) for privilege escalation via commit_creds, modprobe_path overwrite, or kernel ROP chains in CTF and real-world scenarios."
+ },
+ {
+  "name": "libafl",
+  "description": "Builds custom fuzzers with LibAFL, the modular Rust fuzzing library. Covers composing observers, feedbacks, mutators, schedulers, and executors into a fuzzer for targets the standard tools do not fit. Use when writing a bespoke fuzzer or mutator, fuzzing a non-standard target or architecture, implementing a fuzzing research idea, or when libFuzzer and AFL++ lack the control you need."
+ },
+ {
+  "name": "libfuzzer",
+  "description": "Sets up and runs libFuzzer, the coverage-guided fuzzer built into LLVM, on C/C++ code that compiles with Clang. Covers harness structure, -fsanitize=fuzzer builds, corpus and dictionary management, sanitizer integration, and campaign triage. Use when writing or debugging an LLVMFuzzerTestOneInput harness, starting fuzzing on a C/C++ library, choosing between libFuzzer and AFL++, or working out why a libFuzzer run finds nothing."
+ },
+ {
+  "name": "ossfuzz",
+  "description": "Enrolls a project in OSS-Fuzz, Google's free continuous fuzzing service for open source, and drives it locally. Covers project.yaml, Dockerfile and build.sh setup, the helper scripts, reproducing OSS-Fuzz crash reports, and the acceptance criteria. Use when setting up continuous fuzzing for an open-source project, reproducing an OSS-Fuzz bug report, or testing an OSS-Fuzz build before submitting it."
+ },
+ {
+  "name": "protocol-reverse-engineering",
+  "description": "Master network protocol reverse engineering including packet analysis, protocol dissection, and custom protocol documentation. Use when analyzing network traffic, understanding proprietary protocols, or debugging network communication."
+ },
+ {
+  "name": "ruzzy",
+  "description": "Sets up and runs Ruzzy, Trail of Bits' coverage-guided Ruby fuzzer and the only production-ready one for the language. Covers harness structure, fuzzing pure Ruby and the native C extensions in gems, and sanitizer builds. Use when fuzzing a Ruby library or gem, testing a Ruby C extension for memory safety, or asking how to fuzz Ruby at all."
+ },
+ {
+  "name": "sast-configuration",
+  "description": "Configure Static Application Security Testing (SAST) tools for automated vulnerability detection in application code. Use when setting up security scanning, implementing DevSecOps practices, or automating code vulnerability detection."
+ },
+ {
+  "name": "semgrep",
+  "description": "Runs a Semgrep security scan over a codebase: detects languages, selects rulesets, presents the plan for explicit approval, then runs every approved ruleset through scripts/run-scans.sh, which batches the semgrep processes and writes scans.json, and merges the output to SARIF. Supports two scan modes, \"run all\" for full ruleset coverage and \"important only\" for security findings at medium-to-high confidence and impact. Uses Semgrep Pro for cross-file taint analysis when it is available. Use when asked to scan code for vulnerabilities, run a security audit with Semgrep, find bugs, or perform static analysis. For the same scan without the approval gate, use the /static-analysis:semgrep-scan workflow."
+ },
+ {
+  "name": "semgrep-rule-creator",
+  "description": "Creates custom Semgrep rules for detecting security vulnerabilities, bug patterns, and code patterns. Use when writing Semgrep rules or building custom static analysis detections."
+ },
+ {
+  "name": "semgrep-rule-variant-creator",
+  "description": "Creates language variants of existing Semgrep rules. Use when porting a Semgrep rule to specified target languages. Takes an existing rule and target languages as input, produces independent rule+test directories for each language."
+ },
+ {
+  "name": "stack-overflow-and-rop",
+  "description": "Stack overflow and ROP playbook. Use when exploiting buffer overflows to hijack control flow via return address overwrite, ROP chains, ret2libc, ret2csu, ret2dlresolve, or SROP on Linux userland binaries."
+ },
+ {
+  "name": "symbolic-execution-tools",
+  "description": "Symbolic execution and constraint solving playbook. Use when solving CTF reversing challenges, recovering keys, bypassing checks, or automating binary analysis with angr, Z3, or Unicorn Engine."
+ },
+ {
+  "name": "vm-and-bytecode-reverse",
+  "description": "Custom VM and bytecode reverse engineering playbook. Use when CTF challenges or protected software implement custom virtual machines with proprietary bytecode, dispatcher loops, or maze-style challenges."
+ },
+ {
+  "name": "ai-ml-security",
+  "description": "AI/ML security playbook. Use when assessing model supply chain attacks (pickle RCE, poisoned weights), adversarial examples, model poisoning, model stealing, data privacy attacks (membership inference, model inversion), and autonomous agent security risks."
+ },
+ {
+  "name": "algorand-vulnerability-scanner",
+  "description": "Scans Algorand smart contracts for 11 common vulnerabilities including rekeying attacks, unchecked transaction fees, missing field validations, and access control issues. Use when auditing Algorand projects (TEAL/PyTeal)."
+ },
+ {
+  "name": "cairo-vulnerability-scanner",
+  "description": "Scans Cairo/StarkNet smart contracts for 6 critical vulnerabilities including felt252 arithmetic overflow, L1-L2 messaging issues, address conversion problems, and signature replay. Use when auditing StarkNet projects."
+ },
+ {
+  "name": "classical-cipher-analysis",
+  "description": "Classical cipher analysis playbook. Use when encountering substitution ciphers, Vigenere, transposition, XOR, or encoded text in CTF challenges that requires frequency analysis, Kasiski examination, or known-plaintext cryptanalysis."
+ },
+ {
+  "name": "constant-time-analysis",
+  "description": "Detects timing side-channel vulnerabilities in cryptographic code. Use when implementing or reviewing crypto code, encountering division on secrets, secret-dependent branches, or constant-time programming questions in C, C++, Go, Rust, Swift, Java, Kotlin, C#, PHP, JavaScript, TypeScript, Python, or Ruby."
+ },
+ {
+  "name": "constant-time-testing",
+  "description": "Measures timing side channels in cryptographic implementations by running them, using dudect for statistical analysis and Timecop over Valgrind for dynamic tracing. Covers the formal, symbolic, dynamic, and statistical tool categories and how to read a result. Use when testing whether a running implementation is constant-time, measuring timing variance on a compiled binary, or investigating a suspected timing attack. Not for statically inspecting compiler output — the constant-time-analysis plugin covers that."
+ },
+ {
+  "name": "cosmos-vulnerability-scanner",
+  "description": "Scans Cosmos SDK blockchain modules and CosmWasm contracts for consensus-critical vulnerabilities — chain halts, fund loss, state divergence. 25 core + 16 IBC + 10 EVM + 3 CosmWasm patterns. Use when auditing custom x/ modules, reviewing IBC integrations, or assessing pre-launch chain security. Updated for SDK v0.53.x."
+ },
+ {
+  "name": "defi-attack-patterns",
+  "description": "DeFi attack pattern playbook. Use when analyzing flash loan attacks, price oracle manipulation, MEV sandwich attacks, governance exploits, bridge vulnerabilities, and token standard edge cases in decentralized finance protocols."
+ },
+ {
+  "name": "entry-point-analyzer",
+  "description": "Analyzes smart contract codebases to identify state-changing entry points for security auditing. Detects externally callable functions that modify state, categorizes them by access level (public, admin, role-restricted, contract-only), and generates structured audit reports. Excludes view/pure/read-only functions. Use when auditing smart contracts (Solidity, Vyper, Solana/Rust, Move, TON, CosmWasm) or when asked to find entry points, audit flows, external functions, access control patterns, or privileged operations."
+ },
+ {
+  "name": "hash-attack-techniques",
+  "description": "Hash attack playbook. Use when exploiting length extension, MD5/SHA1 collisions, HMAC timing leaks, birthday attacks, or hash-based proof of work in CTF and authorized testing scenarios."
+ },
+ {
+  "name": "lattice-crypto-attacks",
+  "description": "Lattice-based cryptanalysis playbook. Use when attacking RSA via Coppersmith small roots, recovering DSA/ECDSA nonces from bias, solving knapsack problems, or applying LLL/BKZ reduction to cryptographic constructions."
+ },
+ {
+  "name": "memory-forensics",
+  "description": "Master memory forensics techniques including memory acquisition, process analysis, and artifact extraction using Volatility and related tools. Use when analyzing memory dumps, investigating incidents, or performing malware analysis from RAM captures."
+ },
+ {
+  "name": "memory-forensics-volatility",
+  "description": "Memory forensics playbook using Volatility 2/3. Use when analyzing memory dumps for malware analysis, credential extraction, process investigation, code injection detection, and incident response timeline reconstruction."
+ },
+ {
+  "name": "rsa-attack-techniques",
+  "description": "RSA attack playbook for CTF and real-world cryptanalysis. Use when given RSA parameters (n, e, c) and need to recover plaintext by exploiting weak keys, small exponents, shared factors, or padding oracles."
+ },
+ {
+  "name": "smart-contract-vulnerabilities",
+  "description": "Smart contract vulnerability playbook. Use when auditing Solidity/EVM contracts for reentrancy, integer overflow, access control, delegatecall, flash loan, signature replay, and MEV-related attack patterns."
+ },
+ {
+  "name": "solana-vulnerability-scanner",
+  "description": "Scans Solana programs for 6 critical vulnerabilities including arbitrary CPI, improper PDA validation, missing signer/ownership checks, and sysvar spoofing. Use when auditing Solana/Anchor programs."
+ },
+ {
+  "name": "solidity-security",
+  "description": "Master smart contract security best practices to prevent common vulnerabilities and implement secure Solidity patterns. Use when writing smart contracts, auditing existing contracts, or implementing security measures for blockchain applications."
+ },
+ {
+  "name": "steganography-techniques",
+  "description": "Steganography detection and extraction playbook. Use when analyzing images (LSB, PNG chunks, JPEG DCT, EXIF), audio (spectrogram, DTMF), files (polyglots, appended data, ADS), and text (whitespace, zero-width, homoglyphs) for hidden data."
+ },
+ {
+  "name": "substrate-vulnerability-scanner",
+  "description": "Scans Substrate/Polkadot pallets for 7 critical vulnerabilities including arithmetic overflow, panic DoS, incorrect weights, and bad origin checks. Use when auditing Substrate runtimes or FRAME pallets."
+ },
+ {
+  "name": "supply-chain-risk-auditor",
+  "description": "Audits a project's dependencies for supply-chain risk: version-matched advisories for direct dependencies and the full lockfile tree, abandoned or archived upstreams, npm publisher concentration, and install-time script execution. Use when asked to audit dependencies, assess supply-chain or third-party package risk, or review a dependency tree before an engagement."
+ },
+ {
+  "name": "symmetric-cipher-attacks",
+  "description": "Symmetric cipher attack playbook. Use when exploiting block cipher mode weaknesses (CBC padding oracle, ECB cut-and-paste, bit flipping), stream cipher key reuse, or meet-in-the-middle attacks."
+ },
+ {
+  "name": "ton-vulnerability-scanner",
+  "description": "Scans TON (The Open Network) smart contracts for 3 critical vulnerabilities including integer-as-boolean misuse, fake Jetton contracts, and forward TON without gas checks. Use when auditing FunC contracts."
+ },
+ {
+  "name": "traffic-analysis-pcap",
+  "description": "Traffic analysis and PCAP forensics playbook. Use when analyzing network captures including Wireshark filters, protocol analysis (HTTP/DNS/FTP/SMTP/USB/WiFi), data extraction, covert channel detection, PCAP repair, TLS decryption, and tshark command-line analysis."
+ },
+ {
+  "name": "vulnerability-triage-brocards",
+  "description": "This skill should be used when the user asks to \"triage a vulnerability report\", \"assess a CVE\", \"evaluate a bug bounty submission\", \"decide if a finding is valid\", \"review a security finding\", \"dismiss a vulnerability\", \"should we fix this CVE\", \"prioritize a vulnerability report\", or needs to determine whether an incoming vulnerability report warrants investigation. Applies 7 brocards (rules of thumb) to systematically accept, dismiss, or request more information on vulnerability reports, or needs to filter raw findings from agentic vulnerability discovery pipelines before human review."
+ },
+ {
+  "name": "vulnerability-writeup",
+  "description": "Turn vulnerability notes, disclosure reports, PoCs, source code, or Codex Security findings into self-contained, sceptically validated, natural-sounding vulnerability reports. Use for one vulnerability or a disclosure campaign; a Codex Security scan is optional."
+ },
+ {
+  "name": "web3-testing",
+  "description": "Test smart contracts comprehensively using Hardhat and Foundry with unit tests, integration tests, and mainnet forking. Use when testing Solidity contracts, setting up blockchain test suites, or validating DeFi protocols."
+ },
+ {
+  "name": "yara-rule-authoring",
+  "description": "Guides authoring of high-quality YARA-X detection rules for malware identification. Use when writing, reviewing, or optimizing YARA rules. Covers naming conventions, string selection, performance optimization, migration from legacy YARA, and false positive reduction. Triggers on: YARA, YARA-X, malware detection, threat hunting, IOC, signature, crx module, dex module."
+ },
+ {
+  "name": "sec-aimy-skill",
+  "description": "查询和学习 aimy-skill 的离线安全知识、专题技能、证据报告方法及工具接口，依据已选定目标选择相关资料；用于授权安全研究和本地练习，不把资料导入视为扫描器已安装或已验收。"
+ },
+ {
+  "name": "sec-aircrack-ng",
+  "description": "审阅 Aircrack-ng 无线工具能力、捕获格式和离线证据，解释 WiFi 认证/加密前提；用于授权无线审计规划与已有流量分析。"
+ },
+ {
+  "name": "sec-amass",
+  "description": "解释 OWASP Amass 当前 collection engine、资产关联与枚举接口，审阅 YAML 范围配置和既有结果；用于外部攻击面测绘规划。"
+ },
+ {
+  "name": "sec-apktool",
+  "description": "使用 Apktool 解码 Android APK 的 Manifest、资源与 Smali，分析资源依赖并按明确需求重建；适用于 APK 静态审查和资源修复，不作为 Java 反编译器。"
+ },
+ {
+  "name": "sec-awesome-hacking",
+  "description": "检索 Awesome Hacking 的跨领域 awesome-list 聚合目录，按渗透、逆向、密码学、取证等领域发现项目，并把目录链接与真实工具能力、维护状态及外部资料镜像边界分开。"
+ },
+ {
+  "name": "sec-awesome-pentest",
+  "description": "检索 enaqx/awesome-pentest 的渗透测试资源和工具分类目录，按网络、Web、无线、云、逆向、密码审计、报告与实验环境筛选候选；不把目录内容误作已安装工具套件。"
+ },
+ {
+  "name": "sec-binwalk",
+  "description": "使用 Rust 版 Binwalk v3 做固件嵌入文件识别、偏移与熵分析，并在明确范围内提取数据；适用于固件静态拆解，区分 v3 与旧 Python v2 语法。"
+ },
+ {
+  "name": "sec-bloodhound",
+  "description": "分析 BloodHound CE 身份权限图、导入质量与攻击路径证据，映射 REST 查询接口；用于 AD/Azure/OpenGraph 暴露分析和修复排序。"
+ },
+ {
+  "name": "sec-caldera",
+  "description": "分析 Apache CALDERA 演练对象、能力/对手配置、REST 路由与既有 operation 结果；用于 ATT&CK 计划审阅、检测覆盖和复盘。"
+ },
+ {
+  "name": "sec-ciphey",
+  "description": "使用 Rust 版 Ciphey 识别多层编码、古典密码并核验候选明文，或调用其可选 MCP/Rust 库；适用于文本解码与 CTF 分析，不承诺无密钥破解现代强加密。"
+ },
+ {
+  "name": "sec-codex-security",
+  "description": "使用 OpenAI Codex Security 固定快照定位仓库扫描、漏洞发现与验证、威胁建模、修复及修复验证的 CLI/SDK/插件接口；区分报告、候选发现、实际验证和需要额外访问权限的能力。"
+ },
+ {
+  "name": "sec-cyberchef",
+  "description": "使用 CyberChef 配方处理编码、压缩、哈希、时间与结构化数据，验证每一步转换；适用于浏览器本地数据分析，不把 Magic 或解码当成万能现代密码破解。"
+ },
+ {
+  "name": "sec-dnspyex",
+  "description": "使用 dnSpyEx 浏览、调试和编辑 .NET/Unity 程序集，结合 IL、元数据、调用栈和内存证据；适用于授权程序集研究，区分静态读取、动态调试与写入补丁。"
+ },
+ {
+  "name": "sec-ffuf",
+  "description": "分析 ffuf 字典、FUZZ 位置、匹配/过滤、校准与结果；用于 Web 模糊测试配置审查和授权内容发现规划。"
+ },
+ {
+  "name": "sec-frida",
+  "description": "为授权应用设计 Frida 动态插桩、设备和进程发现、函数行为观察与日志分析；区分 Frida 核心、语言绑定和 frida-tools，按实际版本保留接口。"
+ },
+ {
+  "name": "sec-fscan",
+  "description": "审阅 fscan v2 扫描配置、插件能力、Go SDK 和现有结果；用于内网资产评估规划、能力边界分析与结果归并。"
+ },
+ {
+  "name": "sec-ghidra",
+  "description": "使用 Ghidra 分析本地二进制、反汇编、反编译、交叉引用和批处理脚本；适用于多架构程序审计与恶意样本静态研究，不把伪代码当作原始源码。"
+ },
+ {
+  "name": "sec-ghidra-mcp",
+  "description": "使用 LaurieWired/GhidraMCP 的 Ghidra 插件和 Python MCP bridge，按函数、地址、字符串与交叉引用分析本地二进制，并核验读取与重命名/类型/注释写操作的边界。"
+ },
+ {
+  "name": "sec-gitleaks",
+  "description": "使用 Gitleaks 扫描 Git 历史、目录或 stdin 中的秘密，配置规则/基线并复核报告；适用于凭据泄露排查，默认脱敏输出且不自动验证或使用发现的令牌。"
+ },
+ {
+  "name": "sec-hack-skills",
+  "description": "检索并运用 yaklang/HACK.SKILLS 的分层安全知识库，按 Web、API、认证、移动、逆向、密码学、Pwn、网络和取证任务选择原始主题与证据；适用于该项目评估、知识定位和已有工具工作流设计。"
+ },
+ {
+  "name": "sec-hacktricks",
+  "description": "检索 HackTricks 的渗透方法、协议、操作系统、Web、逆向和取证百科固定快照，按 src/SUMMARY.md 路由具体知识，区分本地 mdBook 源文档、外链工具、语言分支与在线更新。"
+ },
+ {
+  "name": "sec-hashcat",
+  "description": "为 hashcat 离线口令审计识别哈希格式、核对设备后端、设计有边界的恢复计划并解释结果；适用于授权哈希/加密容器口令恢复，不把哈希审计视作任意密文解密。"
+ },
+ {
+  "name": "sec-hexstrike-ai",
+  "description": "分析和调用 HexStrike AI 的 Python MCP 客户端与 HTTP 工具服务，按健康检查、工具依赖、任务范围和进程管理组织已有安全工具；用于接口定位与受限安全测试，不把 150+ 包装声明当作全部工具已安装。"
+ },
+ {
+  "name": "sec-httpx",
+  "description": "分析 ProjectDiscovery httpx HTTP 探测参数与 JSONL，解释状态、指纹、TLS 和重定向证据；用于 Web 资产确认规划和结果归并。"
+ },
+ {
+  "name": "sec-ida-pro-mcp",
+  "description": "使用 mrexodia/ida-pro-mcp 固定快照分析 IDA/idalib MCP、数据库会话和 IDAPython 接口，对自有或获授权二进制组织反编译证据；明确 IDA 许可、GUI 弃用方向及官方替代项目提示。"
+ },
+ {
+  "name": "sec-ilspy",
+  "description": "使用 ILSpy/ilspycmd 静态浏览和反编译 .NET 程序集、类型、IL、元数据及资源；适用于 C# 逻辑审计和反编译结果核验，区别 CLI、桌面 UI 与 NuGet API。"
+ },
+ {
+  "name": "sec-imhex",
+  "description": "使用 ImHex 观察二进制字节、解析文件结构、比较差异和构造 Pattern Language 解析器；适用于文件格式逆向与取证读取，区别可视化解析、数据变换和实际写回。"
+ },
+ {
+  "name": "sec-jadx",
+  "description": "使用 JADX 对 APK/DEX/JAR 做 Java 伪源码、资源、调用关系和反混淆分析；适用于 Android 静态审计与定位反编译失败，不保证恢复全部原始源码。"
+ },
+ {
+  "name": "sec-john",
+  "description": "使用 John the Ripper jumbo 核对离线哈希与文件口令格式、提取器、规则和会话状态；适用于授权口令审计与恢复计划，不把默认启动当成只读格式检查。"
+ },
+ {
+  "name": "sec-mitmproxy",
+  "description": "分析 mitmproxy flow、代理选项和 addon 生命周期，映射 mitmproxy/mitmdump/mitmweb 接口；用于 HTTP/TLS 流量诊断与本地离线审阅。"
+ },
+ {
+  "name": "sec-mobsf",
+  "description": "分析 MobSF 移动应用静态/动态报告和 REST 参数，归并 Android/iOS 风险证据；用于样本审阅、版本对比和自动化报告集成。"
+ },
+ {
+  "name": "sec-netexec",
+  "description": "审阅 NetExec 协议/模块选项、认证预算和历史输出；用于内网/AD 评估配置审查、模块选型和证据归并。"
+ },
+ {
+  "name": "sec-nmap",
+  "description": "解释 Nmap 主机/端口/服务结果和 XML，审阅 NSE 脚本及范围、时序配置；用于网络资产盘点与授权安全评估规划。"
+ },
+ {
+  "name": "sec-nuclei",
+  "description": "审阅 Nuclei YAML 模板、工作流和配置，解释 JSONL/SARIF 发现及匹配证据；用于模板选型、误报复核和授权扫描规划。"
+ },
+ {
+  "name": "sec-radare2",
+  "description": "使用 radare2/rabin2/rasm2/r2pipe 分析二进制、符号、字符串、函数和控制流；适用于脚本化静态逆向，区分只读、调试和写入模式。"
+ },
+ {
+  "name": "sec-rea",
+  "description": "使用 REA 的发货制品与证据合同分析 JS/Electron、.NET、Android 或原生目标，定位功能链、比较版本并明确未解决问题；也用于学习 REA。普通完整源码仓库的架构阅读用常规仓库工具。"
+ },
+ {
+  "name": "sec-rsa-ctf-tool",
+  "description": "使用 RsaCtfTool 检查 RSA 参数和弱密钥条件，选择符合数学前提的 CTF 分析方法并验证结果；适用于弱 RSA 审计，不声称任意现代密钥都能破解。"
+ },
+ {
+  "name": "sec-semgrep",
+  "description": "使用 Semgrep 本地规则/CLI/MCP 做代码模式与污点分析、规则编写和发现复核；适用于源码安全审计，明确 Community Edition 与商业跨文件/SCA 能力区别。"
+ },
+ {
+  "name": "sec-shannon",
+  "description": "使用 Shannon 的开源源码感知 Web/API 渗透 Agent，组织源码分析、候选去重、动态验证和报告/CI；明确 OSS 源码要求、Docker/模型依赖及商业黑盒版边界。"
+ },
+ {
+  "name": "sec-sliver",
+  "description": "审阅 Sliver 演练架构、配置、RPC schema 和已有任务/会话证据；用于红队演练规划、接口盘点与防守验证分析。"
+ },
+ {
+  "name": "sec-sqlmap",
+  "description": "分析 sqlmap 请求输入、检测选项、DBMS 适配和已有会话日志；用于 SQL 注入评估规划、误报复核和配置审查。"
+ },
+ {
+  "name": "sec-strix",
+  "description": "使用 Strix 项目固定快照组织代码、Web 与 API 安全评估、结果查看、修复和 CI 扫描，区分本地 Docker Agent、托管云、九个上游 Skills 与附加 MCP 服务器。"
+ },
+ {
+  "name": "sec-subfinder",
+  "description": "审阅 Subfinder 被动来源、API 配置、域名输入与 JSONL 来源证据；用于子域资产发现规划和已有清单归并。"
+ },
+ {
+  "name": "sec-trailofbits-skills",
+  "description": "使用 Trail of Bits Skills 固定快照组织代码安全审计、漏洞变体分析、静态分析、模糊测试、密码实现验证和补丁复核；按插件选择完整上游技能及配套资料，不把整个 marketplace 当作通用渗透工具。"
+ },
+ {
+  "name": "sec-trivy",
+  "description": "使用 Trivy 对镜像、文件系统、IaC、SBOM 与 Kubernetes 做漏洞、配置、秘密和许可检查；适用于供应链与云原生审计，按目标/扫描器/数据库版本解释覆盖。"
+ },
+ {
+  "name": "sec-volatility3",
+  "description": "使用 Volatility 3 分析离线内存镜像、符号与插件结果，提取进程/模块/网络等取证证据；适用于 RAM 取证，不负责采集内存或把无结果视作无入侵。"
+ },
+ {
+  "name": "sec-wireshark",
+  "description": "离线分析 Wireshark/TShark PCAP、协议字段、过滤器和时序证据；用于流量诊断、网络取证与采集配置审阅。"
+ },
+ {
+  "name": "sec-wshobson-agents",
+  "description": "分析和路由 wshobson/agents 多客户端插件集合中的逆向、安全扫描、固件、恶意软件、威胁建模与安全开发组件，保留 Agent、Skill、Command、adapter 的真实区别和源目录。"
+ },
+ {
+  "name": "sec-x64dbg",
+  "description": "使用 x64dbg 对 Windows x86/x64 程序做交互调试、调用栈和内存证据分析；适用于已获授权的本地程序逆向，不编造 GUI 工具的批处理 CLI。"
+ },
+ {
+  "name": "sec-yakit",
+  "description": "分析 Yakit GUI 工作流、Yak gRPC 协议、HTTP 历史与 Fuzzer 结果；用于流量审阅、插件接口理解和授权测试规划。"
+ },
+ {
+  "name": "sec-yara",
+  "description": "编写并验证 YARA 规则，对授权本地文件做字符串/字节/结构特征匹配和分类；适用于样本检测与规则调优，说明经典 YARA 处于维护模式且命中不等于恶意定论。"
+ },
+ {
+  "name": "sec-zap",
+  "description": "审阅 ZAP 会话、上下文、代理/扫描配置与告警，映射核心 API；用于 Web 动态测试规划、被动分析和 CI 结果复核。"
+ },
+ {
+  "name": "accessibility-compliance",
+  "description": "Implement WCAG 2.2 compliant interfaces with mobile accessibility, inclusive design patterns, and assistive technology support. Use when auditing accessibility, implementing ARIA patterns, building for screen readers, or ensuring inclusive user experiences."
+ },
+ {
+  "name": "agentic-actions-auditor",
+  "description": "Audits GitHub Actions workflows for security vulnerabilities in AI agent integrations including Claude Code Action, Gemini CLI, OpenAI Codex, and GitHub AI Inference. Detects attack vectors where attacker-controlled input reaches AI agents running in CI/CD pipelines, including env var intermediary patterns, direct expression injection, dangerous sandbox configurations, and wildcard user allowlists. Use when reviewing workflow files that invoke AI coding agents, auditing CI/CD pipeline security for prompt injection risks, or evaluating agentic action configurations."
+ },
+ {
+  "name": "ai-debt-detector",
+  "description": "Use after generating code, after accepting AI suggestions, or when reviewing AI-written modules. Also use when code works but feels brittle, when error handling seems thin, when orphaned resources or missing cleanup are suspected, or when the agent claims done but hidden debt may exist. Catches the specific failure patterns AI agents produce that humans would not."
+ },
+ {
+  "name": "airflow-dag-patterns",
+  "description": "Build production Apache Airflow DAGs with best practices for operators, sensors, testing, and deployment. Use when creating data pipelines, orchestrating workflows, or scheduling batch jobs."
+ },
+ {
+  "name": "angular-migration",
+  "description": "Migrate from AngularJS to Angular using hybrid mode, incremental component rewriting, and dependency injection updates. Use when upgrading AngularJS applications, planning framework migrations, or modernizing legacy Angular code."
+ },
+ {
+  "name": "api-design-principles",
+  "description": "Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight developers. Use when designing new APIs, reviewing API specifications, or establishing API design standards."
+ },
+ {
+  "name": "architecture-decision-records",
+  "description": "Write and maintain Architecture Decision Records (ADRs) following best practices for technical decision documentation. Use when documenting significant technical decisions, reviewing past architectural choices, or establishing decision processes."
+ },
+ {
+  "name": "architecture-patterns",
+  "description": "Implement proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design. Use this skill when designing clean architecture for a new microservice, when refactoring a monolith to use bounded contexts, when implementing hexagonal or onion architecture patterns, or when debugging dependency cycles between application layers."
+ },
+ {
+  "name": "assess-patch-risk",
+  "description": "Assess an immutable patch artifact's program impact, regression risk, and auto-merge eligibility. Use for generated patch files, provider pull-request diffs, or commit ranges when reviewers need evidence about affected runtime paths, contracts, tests, and recoverability. This skill is read-only and does not generate, edit, apply, push, or merge the patch."
+ },
+ {
+  "name": "async-python-patterns",
+  "description": "Master Python asyncio, concurrent programming, and async/await patterns for high-performance applications. Use when building async APIs, concurrent systems, or I/O-bound applications requiring non-blocking operations."
+ },
+ {
+  "name": "audit-augmentation",
+  "description": "Augments Trailmark code graphs with external audit findings from SARIF static analysis results, weAudit annotation files, and version-gated Trailmark 0.4.x binary-analysis graph exports. Maps findings to graph nodes by file and line overlap, creates severity-based subgraphs, and enables cross-referencing findings with pre-analysis data (blast radius, taint, etc.). Use when projecting SARIF results onto a code graph, overlaying weAudit annotations, importing binary graph findings, cross-referencing Semgrep, CodeQL, or binary-analysis findings with call graph data, or visualizing audit findings in the context of code structure."
+ },
+ {
+  "name": "audit-context-building",
+  "description": "Understand a codebase before looking for bugs in it - what each function assumes, what it guarantees, and what it depends on elsewhere. Use when starting an audit, threat model, or architecture review on unfamiliar code, and before any vulnerability-hunting pass."
+ },
+ {
+  "name": "audit-prep-assistant",
+  "description": "Prepares codebases for security review using Trail of Bits' checklist. Helps set review goals, runs static analysis tools, increases test coverage, removes dead code, ensures accessibility, and generates documentation (flowcharts, user stories, inline comments). Use when preparing your own codebase to be audited by someone else, getting a repository review-ready before an external security review, deciding what to fix before auditors start, or asking what assessors need from a project. For understanding unfamiliar code you are about to audit, use audit-context-building instead."
+ },
+ {
+  "name": "auth-implementation-patterns",
+  "description": "Master authentication and authorization patterns including JWT, OAuth2, session management, and RBAC to build secure, scalable access control systems. Use when implementing auth systems, securing APIs, or debugging security issues."
+ },
+ {
+  "name": "avoid-ai-writing",
+  "description": "Audit and rewrite prose so it stops reading as machine-generated. Use this skill when asked to remove AI-isms, clean up AI writing, edit a draft for AI tells, audit a README, changelog, release note, PR description, or blog post for machine-sounding prose, or make text sound less like AI. Supports a detect-only mode, a rewrite mode, and an edit-in-place mode, with optional voice and context profiles."
+ },
+ {
+  "name": "backtesting-frameworks",
+  "description": "Build robust backtesting systems for trading strategies with proper handling of look-ahead bias, survivorship bias, and transaction costs. Use when developing trading algorithms, validating strategies, or building backtesting infrastructure."
+ },
+ {
+  "name": "bash-defensive-patterns",
+  "description": "Master defensive Bash programming techniques for production-grade scripts. Use when writing robust shell scripts, CI/CD pipelines, or system utilities requiring fault tolerance and safety."
+ },
+ {
+  "name": "bats-testing-patterns",
+  "description": "Master Bash Automated Testing System (Bats) for comprehensive shell script testing. Use when writing tests for shell scripts, CI/CD pipelines, or requiring test-driven development of shell utilities."
+ },
+ {
+  "name": "bazel-build-optimization",
+  "description": "Optimize Bazel builds for large-scale monorepos. Use when configuring Bazel, implementing remote execution, or optimizing build performance for enterprise codebases."
+ },
+ {
+  "name": "before-you-build",
+  "description": "Pre-build product and feature risk review for founders, product managers, and AI-assisted builders. Use this skill when the user is about to build a landing page, MVP, SaaS product, internal tool, agent workflow, or major feature and needs to check demand, positioning, monetization, retention, trust, distribution, and adoption risk before implementation starts."
+ },
+ {
+  "name": "billing-automation",
+  "description": "Build automated billing systems for recurring payments, invoicing, subscription lifecycle, and dunning management. Use when implementing subscription billing, automating invoicing, or managing recurring payment systems."
+ },
+ {
+  "name": "block-no-verify-hook",
+  "description": "Configure a PreToolUse hook to prevent AI agents from skipping git pre-commit hooks with --no-verify and other bypass flags. Use when setting up Claude Code projects that enforce commit quality gates."
+ },
+ {
+  "name": "brand-landingpage",
+  "description": "Brand-first landing page designer — runs a brand-identity interview (colors, typography, shape language), then generates and iterates on a polished landing page via Stitch with deployment-ready HTML. Use when the user asks to create, design, or build a landing page, homepage, or marketing page and has no established visual direction. Skip when they have a design mockup, need a dashboard or app UI, are working at component level, building a multi-page app, or restyling with known design tokens — use frontend-design instead."
+ },
+ {
+  "name": "c-review",
+  "description": "Performs comprehensive C/C++ security review for memory corruption, integer overflows, race conditions, and platform-specific vulnerabilities. Use when auditing native C/C++ applications, reviewing daemons or services for memory safety, or hunting integer overflow / use-after-free / race conditions in userspace code."
+ },
+ {
+  "name": "changelog-automation",
+  "description": "Automate changelog generation from commits, PRs, and releases following Keep a Changelog format. Use when setting up release workflows, generating release notes, or standardizing commit conventions."
+ },
+ {
+  "name": "checkpoint-promotion",
+  "description": "Gate fine-tuned checkpoints with drift budgets, paired comparison, and forgetting checks before promotion. Use after a training run produces a checkpoint, when deciding whether a tuned model ships, or when a promoted model needs re-gating against updated goldens."
+ },
+ {
+  "name": "chrome-mcp-troubleshooting",
+  "description": "Diagnose and fix Claude in Chrome MCP extension connectivity issues. Use when mcp__claude-in-chrome__* tools fail, return \"Browser extension is not connected\", or behave erratically."
+ },
+ {
+  "name": "code-improver",
+  "description": "Runs an autonomous review-and-fix improvement loop over any code target — a skill, plugin, module, or directory — using a reviewer the user names: any installed skill or agent. Keeps a cross-round findings ledger, escalates when fixes stop converging, and guards scope mechanically. Use when asked to 'improve this code until review passes', 'run an improvement loop with <reviewer>', or to iterate review-and-fix with a specific reviewer. For skills prefer the skill-improver entry; for a branch prefer pr-improver."
+ },
+ {
+  "name": "code-maturity-assessor",
+  "description": "Systematic code maturity assessment using Trail of Bits' 9-category framework. Analyzes codebase for arithmetic safety, auditing practices, access controls, complexity, decentralization, documentation, MEV risks, low-level code, and testing, then produces a scorecard with evidence-based ratings and a priority-ordered roadmap. Use when assessing or scoring the maturity of a smart contract or blockchain codebase, producing a maturity scorecard or evaluation, or judging how mature, well-tested, or well-documented such a project is against a rubric."
+ },
+ {
+  "name": "code-review-excellence",
+  "description": "Master effective code review practices to provide constructive feedback, catch bugs early, and foster knowledge sharing while maintaining team morale. Use when reviewing pull requests, establishing review standards, or mentoring developers."
+ },
+ {
+  "name": "competitive-landscape",
+  "description": "Analyze competition, identify differentiation opportunities, and develop winning market positioning strategies using Porter's Five Forces, Blue Ocean Strategy, and positioning maps. Use this skill when evaluating competitors, assessing market positioning, identifying sustainable competitive advantages, or preparing competitive strategy analysis for a startup or investor pitch."
+ },
+ {
+  "name": "connectivity-triage",
+  "description": "Use this skill when debugging active macOS connectivity failures, when an API or MCP service times out or disconnects, when DNS resolution is failing or inconsistent, or when video calls or other interactive traffic show packet loss or latency. Isolate local-LAN, DNS, upstream-path, and remote-service/application fault domains with built-in, non-destructive tools."
+ },
+ {
+  "name": "context-driven-development",
+  "description": "Creates and maintains project context artifacts (product.md, tech-stack.md, workflow.md, tracks.md) in a `conductor/` directory. Scaffolds new projects from scratch, extracts context from existing codebases, validates artifact consistency before implementation, and synchronizes documents as the project evolves. Use when setting up a project, creating or updating product docs, managing a tech stack file, defining development workflows, tracking work units, onboarding to an existing codebase, or running project scaffolding."
+ },
+ {
+  "name": "cost-optimization",
+  "description": "Optimize cloud costs across AWS, Azure, GCP, and OCI through resource rightsizing, tagging strategies, reserved instances, and spending analysis. Use when reducing cloud expenses, analyzing infrastructure costs, or implementing cost governance policies."
+ },
+ {
+  "name": "cqrs-implementation",
+  "description": "Implement Command Query Responsibility Segregation for scalable architectures. Use when separating read and write models, optimizing query performance, or building event-sourced systems."
+ },
+ {
+  "name": "crypto-protocol-diagram",
+  "description": "Extracts protocol message flow from source code, RFCs, academic papers, pseudocode, informal prose, ProVerif (.pv), or Tamarin (.spthy) models and generates Mermaid sequenceDiagrams with cryptographic annotations. Use when diagramming a crypto protocol, visualizing a handshake or key exchange flow, extracting message flow from a spec or RFC, diagramming a ProVerif or Tamarin model, or drawing sequence diagrams for TLS, Noise, Signal, X3DH, Double Ratchet, FROST, DH, or ECDH protocols."
+ },
+ {
+  "name": "data-quality-frameworks",
+  "description": "Implement data quality validation with Great Expectations, dbt tests, and data contracts. Use when building data quality pipelines, implementing validation rules, or establishing data contracts."
+ },
+ {
+  "name": "data-storytelling",
+  "description": "Transform data into compelling narratives using visualization, context, and persuasive structure. Use when presenting analytics to stakeholders, creating data reports, or building executive presentations."
+ },
+ {
+  "name": "database-migration",
+  "description": "Execute database migrations across ORMs and platforms with zero-downtime strategies, data transformation, and rollback procedures. Use when migrating databases, changing schemas, performing data transformations, or implementing zero-downtime deployment strategies."
+ },
+ {
+  "name": "dataset-curation",
+  "description": "Prepare, format, and validate datasets for supervised fine-tuning and preference training. Use when converting raw data into training format, applying chat templates, configuring sequence packing, generating synthetic training data, or writing a dataset card before a run."
+ },
+ {
+  "name": "dbt-transformation-patterns",
+  "description": "Master dbt (data build tool) for analytics engineering with model organization, testing, documentation, and incremental strategies. Use when building data transformations, creating data models, or implementing analytics engineering best practices."
+ },
+ {
+  "name": "debugging-strategies",
+  "description": "Master systematic debugging techniques, profiling tools, and root cause analysis to efficiently track down bugs across any codebase or technology stack. Use when investigating bugs, performance issues, or unexpected behavior."
+ },
+ {
+  "name": "defi-protocol-templates",
+  "description": "Implement DeFi protocols with production-ready templates for staking, AMMs, governance, and flash loans. Use when building decentralized finance applications or smart contract protocols."
+ },
+ {
+  "name": "define-security-policy",
+  "description": "Define, review, or update SECURITY.md guidance for a repository or component. Use when the user wants to clarify what Codex Security should review, what is out of scope, which security properties must hold, or whether existing guidance still matches the code."
+ },
+ {
+  "name": "dependency-upgrade",
+  "description": "Manage major dependency version upgrades with compatibility analysis, staged rollout, and comprehensive testing. Use when upgrading framework versions, updating major dependencies, or managing breaking changes in libraries."
+ },
+ {
+  "name": "deployment-pipeline-design",
+  "description": "Design multi-stage CI/CD pipelines with approval gates, security checks, and deployment orchestration. Use this skill when designing zero-downtime deployment pipelines, implementing canary rollout strategies, setting up multi-environment promotion workflows, or debugging failed deployment gates in CI/CD."
+ },
+ {
+  "name": "deserialization-insecure",
+  "description": "Insecure deserialization playbook. Use when Java, PHP, or Python applications deserialize untrusted data via ObjectInputStream, unserialize, pickle, or similar mechanisms that may lead to RCE, file access, or privilege escalation."
+ },
+ {
+  "name": "design-system-patterns",
+  "description": "Build scalable design systems with design tokens, theming infrastructure, and component architecture patterns. Use when creating design tokens, implementing theme switching, building component libraries, or establishing design system foundations."
+ },
+ {
+  "name": "devcontainer-setup",
+  "description": "Creates devcontainers with Claude Code, language-specific tooling (Python/Node/Rust/Go), and persistent volumes. Use when adding devcontainer support to a project, setting up isolated development environments, or configuring sandboxed Claude Code workspaces."
+ },
+ {
+  "name": "diagramming-code",
+  "description": "Generates Mermaid diagrams from Trailmark code graphs. Produces call graphs, class hierarchies, module dependency maps, containment diagrams, complexity heatmaps, and attack surface data flow visualizations. Use when visualizing code architecture, drawing call graphs, generating class diagrams, creating dependency maps, producing complexity heatmaps, or visualizing data flow and attack surface paths as Mermaid diagrams."
+ },
+ {
+  "name": "differential-review",
+  "description": "Performs security-focused differential review of code changes. Adapts analysis depth to codebase size, uses git blame for context, calculates blast radius by counting callers, checks test coverage of modified code, and generates a markdown report. Use when reviewing a PR, commit, or diff for security vulnerabilities, checking whether a change re-introduces a previously fixed bug, asking what else a change could break, or finding which modified code has no test covering it."
+ },
+ {
+  "name": "dimensional-analysis",
+  "description": "Annotates codebases with dimensional analysis comments documenting units, dimensions, and decimal scaling. Use when someone asks to annotate units in a codebase, perform a dimensional analysis, or find vulnerabilities in a DeFi protocol, offchain code, or other blockchain-related codebase with arithmetic. Prevents dimensional mismatches and catches formula bugs early."
+ },
+ {
+  "name": "distributed-tracing",
+  "description": "Implement distributed tracing with Jaeger and Tempo to track requests across microservices and identify performance bottlenecks. Use when debugging microservices, analyzing request flows, or implementing observability for distributed systems."
+ },
+ {
+  "name": "dotnet-backend-patterns",
+  "description": "Master C#/.NET backend development patterns for building robust APIs, MCP servers, and enterprise applications. Covers async/await, dependency injection, Entity Framework Core, Dapper, configuration, caching, and testing with xUnit. Use when developing .NET backends, reviewing C# code, or designing API architectures."
+ },
+ {
+  "name": "e2e-testing-patterns",
+  "description": "Master end-to-end testing with Playwright and Cypress to build reliable test suites that catch bugs, improve confidence, and enable fast deployment. Use when implementing E2E tests, debugging flaky tests, or establishing testing standards."
+ },
+ {
+  "name": "embedding-strategies",
+  "description": "Select and optimize embedding models for semantic search and RAG applications. Use when choosing embedding models, implementing chunking strategies, or optimizing embedding quality for specific domains."
+ },
+ {
+  "name": "employment-contract-templates",
+  "description": "Create employment contracts, offer letters, and HR policy documents following legal best practices. Use when drafting employment agreements, creating HR policies, or standardizing employment documentation."
+ },
+ {
+  "name": "error-handling-patterns",
+  "description": "Master error handling patterns across languages including exceptions, Result types, error propagation, and graceful degradation to build resilient applications. Use when implementing error handling, designing APIs, or improving application reliability."
+ },
+ {
+  "name": "eval-harness-first",
+  "description": "Build the evaluation harness that gates every fine-tuning run — golden sets, per-failure-mode graders, judge calibration, and base-model baselines. Use when starting a fine-tuning effort, when converting traces into an eval set, or when calibrating a judge against human labels."
+ },
+ {
+  "name": "evaluation-methodology",
+  "description": "PluginEval quality methodology, covering dimensions, rubrics, and scoring formulas. Use this skill when understanding how plugin quality is measured, when interpreting a low score on a specific dimension, when deciding how to improve a skill's triggering accuracy or orchestration fitness, when setting score thresholds for your marketplace, or when explaining quality badges to external partners like Neon."
+ },
+ {
+  "name": "event-store-design",
+  "description": "Design and implement event stores for event-sourced systems. Use when building event sourcing infrastructure, choosing event store technologies, or implementing event persistence patterns."
+ },
+ {
+  "name": "fastapi-templates",
+  "description": "Create production-ready FastAPI projects with async patterns, dependency injection, and comprehensive error handling. Use when building new FastAPI applications or setting up backend API projects."
+ },
+ {
+  "name": "file-conversion",
+  "description": "Use when the user needs a local file converted between common image, audio, video, document, or data formats. Select installed tools, preserve originals, and verify the output."
+ },
+ {
+  "name": "finding-discovery",
+  "description": "Use when Codex is already in the finding-discovery phase of a security scan or the user explicitly asks to discover candidate security findings in a repository or code change. Do not use as the primary trigger for full PR, commit, branch, patch, or repository scans."
+ },
+ {
+  "name": "finetuning-method-selection",
+  "description": "Decide whether to fine-tune at all, and route to the right method (SFT, DPO/ORPO/KTO, GRPO/RLVR, continued pretraining) and base model. Use when starting any fine-tuning effort, when unsure whether RAG or prompting would suffice, or when choosing between preference-optimization and reinforcement methods."
+ },
+ {
+  "name": "fix-finding",
+  "description": "Use only when the user explicitly asks to fix and verify a validated or plausible security vulnerability. Do not use for ordinary bug fixes, correctness or design review findings, general validation, or full PR, commit, branch, patch, or repository scans."
+ },
+ {
+  "name": "fix-security-vulnerabilities-with-strix",
+  "description": "Fix security vulnerabilities found by a Strix pentest (open-source CLI or app.strix.ai cloud) — triage by severity, patch the root cause rather than the symptom, and re-run Strix to prove each fix actually closes the exploit. Handles injection, XSS, SSRF, broken access control, IDOR, and other validated findings. Use after a Strix scan reports findings, or when the user asks to remediate, patch, or fix security issues from a strix_runs report, vulnerabilities.json, findings.sarif, or a cloud scan."
+ },
+ {
+  "name": "fp-check",
+  "description": "Systematically verifies suspected security bugs to eliminate false positives, producing a TRUE POSITIVE or FALSE POSITIVE verdict with documented evidence for each. Use when asked whether a specific finding is real, exploitable, or a false positive, or to verify or validate a suspected vulnerability — not for hunting or discovering new bugs."
+ },
+ {
+  "name": "gdpr-data-handling",
+  "description": "Implement GDPR-compliant data handling with consent management, data subject rights, and privacy by design. Use when building systems that process EU personal data, implementing privacy controls, or conducting GDPR compliance reviews."
+ },
+ {
+  "name": "genotoxic",
+  "description": "Graph-informed mutation testing triage. Parses codebases with Trailmark, runs mutation testing and necessist, then uses survived mutants, unnecessary test statements, and call graph data to identify false positives, missing test coverage, and fuzzing targets. Use when triaging survived mutants, analyzing mutation testing results, identifying test gaps, finding fuzzing targets from weak tests, running mutation frameworks (including circomvent and cairo-mutants), or using necessist."
+ },
+ {
+  "name": "gh-cli",
+  "description": "Enforces authenticated gh CLI workflows over unauthenticated curl, WebFetch, and MCP fetch patterns. Use when working with GitHub URLs, API access, pull requests, or issues."
+ },
+ {
+  "name": "git-advanced-workflows",
+  "description": "Master advanced Git workflows including rebasing, cherry-picking, bisect, worktrees, and reflog to maintain clean history and recover from any situation. Use when managing complex Git histories, collaborating on feature branches, or troubleshooting repository issues."
+ },
+ {
+  "name": "github-actions-templates",
+  "description": "Create production-ready GitHub Actions workflows for automated testing, building, and deploying applications. Use when setting up CI/CD with GitHub Actions, automating development workflows, or creating reusable workflow templates."
+ },
+ {
+  "name": "github-triage",
+  "description": "Triages a repository's open GitHub issues and pull requests via the gh CLI. Optionally reviews and merges ready PRs — incrementally merging passing automated/bot PRs and maintainer-approved ones, and spawning review subagents for never-reviewed ones — then closes already-resolved issues with comments citing the resolving PR or commit, cross-links issues with their pending fix PRs, and assigns local-only priority and change-size estimates for everything outstanding. Use when triaging, grooming, or reviewing a repository's open issues and PRs."
+ },
+ {
+  "name": "gitlab-ci-patterns",
+  "description": "Build GitLab CI/CD pipelines with multi-stage workflows, caching, and distributed runners for scalable automation. Use when implementing GitLab CI/CD, optimizing pipeline performance, or setting up automated testing and deployment."
+ },
+ {
+  "name": "gitops-workflow",
+  "description": "Implement GitOps workflows with ArgoCD and Flux for automated, declarative Kubernetes deployments with continuous reconciliation. Use when implementing GitOps practices, automating Kubernetes deployments, or setting up declarative infrastructure management."
+ },
+ {
+  "name": "go-concurrency-patterns",
+  "description": "Master Go concurrency with goroutines, channels, sync primitives, and context. Use when building concurrent Go applications, implementing worker pools, or debugging race conditions."
+ },
+ {
+  "name": "goal-prompt",
+  "description": "Drafts copy-paste-ready /goal commands for goal mode in Claude Code and Codex. Use when the user asks to create, write, rewrite, improve, compress, clean up, or prepare a goal prompt, goal condition, /goal command, goal-mode objective, or copy-ready long-running task objective."
+ },
+ {
+  "name": "godot-gdscript-patterns",
+  "description": "Master Godot 4 GDScript patterns including signals, scenes, state machines, and optimization. Use when building Godot games, implementing game systems, or learning GDScript best practices."
+ },
+ {
+  "name": "grafana-dashboards",
+  "description": "Create and manage production Grafana dashboards for real-time visualization of system and application metrics. Use when building monitoring dashboards, visualizing metrics, or creating operational observability interfaces."
+ },
+ {
+  "name": "graph-evolution",
+  "description": "Compares Trailmark code graphs at two source code snapshots (git commits, tags, or directories) to surface security-relevant structural changes. Detects new attack paths, complexity shifts, blast radius growth, taint propagation changes, and privilege boundary modifications that text diffs miss. Use when comparing code between commits or tags, analyzing structural evolution, detecting attack surface growth, reviewing what changed between audit snapshots, or finding security-relevant changes that text diffs miss."
+ },
+ {
+  "name": "grounded-vault",
+  "description": "Use when maintaining a durable Markdown knowledge store that agents compile from sources, when every number or quote in a wiki page must trace back to an immutable source, or when compiled pages need cheap drift detection against the code they describe. Teaches the raw/wiki/archive layout, per-claim provenance links, and git fingerprints for zero-token staleness checks."
+ },
+ {
+  "name": "grpo-rlvr-training",
+  "description": "Train reasoning and verifiable-task behavior with GRPO and reinforcement learning from verifiable rewards (RLVR). Use when task success is algorithmically checkable (math, code, tool calls, structured output), when designing GRPO reward functions, or when a GRPO run diverges or reward-hacks."
+ },
+ {
+  "name": "guidelines-advisor",
+  "description": "Smart contract development advisor based on Trail of Bits' best practices. Analyzes codebase to generate documentation/specifications, review architecture, check upgradeability patterns, assess implementation quality, identify pitfalls, review dependencies, and evaluate testing. Use when asking whether a smart contract project follows development best practices, reviewing on-chain/off-chain split, upgradeability, or delegatecall proxy patterns against guidelines, or seeking recommendations on contract design, inheritance, events, documentation, dependencies, or test strategy."
+ },
+ {
+  "name": "hads",
+  "description": "Use when writing technical documentation that needs to be readable by both humans and AI models, converting existing docs to HADS format, validating a HADS document, or optimizing documentation for token-efficient AI consumption."
+ },
+ {
+  "name": "helm-chart-scaffolding",
+  "description": "Design, organize, and manage Helm charts for templating and packaging Kubernetes applications with reusable configurations. Use when creating Helm charts, packaging Kubernetes applications, or implementing templated deployments."
+ },
+ {
+  "name": "hermes-tweet",
+  "description": "Install and operate Hermes Tweet, a Hermes Agent plugin for X/Twitter research, timeline reading, tweet analysis, and approval-gated private or state-changing operations. Use this skill when installing Hermes Tweet, researching X/Twitter accounts, monitoring launch signals, investigating mentions, auditing giveaways, or preparing gated X operations. Use proactively when a Hermes Agent workflow needs current X/Twitter context. Requires XQUIK_API_KEY for read and action tools."
+ },
+ {
+  "name": "hybrid-cloud-networking",
+  "description": "Configure secure, high-performance connectivity between on-premises infrastructure and cloud platforms using VPN and dedicated connections. Use when building hybrid cloud architectures, connecting data centers to cloud, or implementing secure cross-premises networking."
+ },
+ {
+  "name": "hybrid-search-implementation",
+  "description": "Combine vector and keyword search for improved retrieval. Use when implementing RAG systems, building search engines, or when neither approach alone provides sufficient recall."
+ },
+ {
+  "name": "incident-runbook-templates",
+  "description": "Create structured incident response runbooks with step-by-step procedures, escalation paths, and recovery actions. Use this skill when building a service outage runbook for a payment processing system; creating database incident procedures covering connection pool exhaustion, replication lag, and disk space alerts; onboarding new on-call engineers who need step-by-step recovery guides written for a 3 AM brain; or standardizing escalation matrices across multiple engineering teams."
+ },
+ {
+  "name": "interaction-design",
+  "description": "Design and implement microinteractions, motion design, transitions, and user feedback patterns. Use when adding polish to UI interactions, implementing loading states, or creating delightful user experiences."
+ },
+ {
+  "name": "interpreting-culture-index",
+  "description": "Interprets Culture Index (CI) surveys, behavioral profiles, and personality assessment data. Supports individual profile interpretation, team composition analysis (gas/brake/glue), burnout detection, profile comparison, hiring profiles, manager coaching, interview transcript analysis for trait prediction, candidate debrief, onboarding planning, and conflict mediation. Accepts extracted JSON or PDF input via OpenCV extraction script. Use when the user shares a Culture Index PDF or JSON profile, asks what someone's CI traits mean, compares Culture Index profiles across a team or against a hiring profile, or asks about burnout risk from Survey-versus-Job gaps."
+ },
+ {
+  "name": "istio-traffic-management",
+  "description": "Configure Istio traffic management including routing, load balancing, circuit breakers, and canary deployments. Use when implementing service mesh traffic policies, progressive delivery, or resilience patterns."
+ },
+ {
+  "name": "javascript-testing-patterns",
+  "description": "Implement comprehensive testing strategies using Jest, Vitest, and Testing Library for unit tests, integration tests, and end-to-end testing with mocking, fixtures, and test-driven development. Use when writing JavaScript/TypeScript tests, setting up test infrastructure, or implementing TDD/BDD workflows."
+ },
+ {
+  "name": "k8s-manifest-generator",
+  "description": "Create production-ready Kubernetes manifests for Deployments, Services, ConfigMaps, and Secrets following best practices and security standards. Use when generating Kubernetes YAML manifests, creating K8s resources, or implementing production-grade Kubernetes configurations."
+ },
+ {
+  "name": "k8s-security-policies",
+  "description": "Implement Kubernetes security policies including NetworkPolicy, PodSecurityPolicy, and RBAC for production-grade security. Use when securing Kubernetes clusters, implementing network isolation, or enforcing pod security standards."
+ },
+ {
+  "name": "kpi-dashboard-design",
+  "description": "Design effective KPI dashboards with metrics selection, visualization best practices, and real-time monitoring patterns. Use this skill when building an executive SaaS metrics dashboard tracking MRR, churn, and LTV/CAC ratios; designing an operations center with live service health and request throughput; creating a cohort retention analysis view for a product team; or debugging a dashboard where metrics contradict each other due to inconsistent calculation methodology."
+ },
+ {
+  "name": "langchain-architecture",
+  "description": "Design LLM applications using LangChain 1.x and LangGraph for agents, memory, and tool integration. Use when building LangChain applications, implementing AI agents, or creating complex LLM workflows."
+ },
+ {
+  "name": "let-fate-decide",
+  "description": "Draws the 12 Houses of the Zodiac Tarot spread to inject entropy into planning when prompts are vague, ambiguous, or casually delegated. Interprets the spread to guide next steps. Use when the user says 'let fate decide', 'YOLO', 'whatever', 'idk', or other nonchalant phrases, makes Yu-Gi-Oh references, or when you are about to arbitrarily pick between multiple reasonable approaches. Prefer over asking clarifying questions when the user's tone is casual or playful rather than precision-seeking."
+ },
+ {
+  "name": "linkerd-patterns",
+  "description": "Implement Linkerd service mesh patterns for lightweight, security-focused service mesh deployments. Use when setting up Linkerd, configuring traffic policies, or implementing zero-trust networking with minimal overhead."
+ },
+ {
+  "name": "llm-evaluation",
+  "description": "Implement comprehensive evaluation strategies for LLM applications using automated metrics, human feedback, and benchmarking. Use when testing LLM performance, measuring AI application quality, or establishing evaluation frameworks."
+ },
+ {
+  "name": "lora-qlora-recipes",
+  "description": "Configure LoRA and QLoRA supervised fine-tuning with current best-practice hyperparameters. Use when writing or reviewing a LoRA/QLoRA training configuration, choosing rank/alpha/target modules, or deciding between LoRA, QLoRA, and full fine-tuning."
+ },
+ {
+  "name": "market-sizing-analysis",
+  "description": "Calculate TAM/SAM/SOM for market opportunities using top-down, bottom-up, and value theory methodologies. Use this skill when sizing markets, estimating addressable revenue, validating market opportunity for a new venture, or building investor-ready market analysis for a startup pitch or business plan."
+ },
+ {
+  "name": "memory-safety-patterns",
+  "description": "Implement memory-safe programming with RAII, ownership, smart pointers, and resource management across Rust, C++, and C. Use when writing safe systems code, managing resources, or preventing memory bugs."
+ },
+ {
+  "name": "mermaid-to-proverif",
+  "description": "Translates Mermaid sequenceDiagrams describing cryptographic protocols into ProVerif formal verification models (.pv files). Use when generating a ProVerif model, formally verifying a protocol, converting a Mermaid diagram to ProVerif, verifying protocol security properties (secrecy, authentication, forward secrecy), checking for replay attacks, or producing a .pv file from a sequence diagram."
+ },
+ {
+  "name": "microservices-patterns",
+  "description": "Design microservices architectures with service boundaries, event-driven communication, and resilience patterns. Use when building distributed systems, decomposing monoliths, or implementing microservices."
+ },
+ {
+  "name": "ml-pipeline-workflow",
+  "description": "Build end-to-end MLOps pipelines from data preparation through model training, validation, and production deployment. Use when creating ML pipelines, implementing MLOps practices, or automating model training and deployment workflows."
+ },
+ {
+  "name": "mobile-android-design",
+  "description": "Master Material Design 3 and Jetpack Compose patterns for building native Android apps. Use when designing Android interfaces, implementing Compose UI, or following Google's Material Design guidelines."
+ },
+ {
+  "name": "mobile-ios-design",
+  "description": "Master iOS Human Interface Guidelines and SwiftUI patterns for building native iOS apps. Use when designing iOS interfaces, implementing SwiftUI views, or ensuring apps follow Apple's design principles."
+ },
+ {
+  "name": "modern-cpp",
+  "description": "Guides C++ code toward modern idioms (C++20/23/26). Use when writing new C++ code, modernizing legacy patterns, or working on security-critical C++. Replaces raw pointers with smart pointers, SFINAE with concepts, printf with std::print, error codes with std::expected."
+ },
+ {
+  "name": "modern-javascript-patterns",
+  "description": "Master ES6+ features including async/await, destructuring, spread operators, arrow functions, promises, modules, iterators, generators, and functional programming patterns for writing clean, efficient JavaScript code. Use when refactoring legacy code, implementing modern patterns, or optimizing JavaScript applications."
+ },
+ {
+  "name": "modern-python",
+  "description": "Configures Python projects with modern tooling (uv, ruff, ty). Use when creating projects, writing standalone scripts, or migrating from pip/Poetry/mypy/black."
+ },
+ {
+  "name": "monorepo-management",
+  "description": "Master monorepo management with Turborepo, Nx, and pnpm workspaces to build efficient, scalable multi-package repositories with optimized builds and dependency management. Use when setting up monorepos, optimizing builds, or managing shared dependencies."
+ },
+ {
+  "name": "mtls-configuration",
+  "description": "Configure mutual TLS (mTLS) for zero-trust service-to-service communication. Use when implementing zero-trust networking, certificate management, or securing internal service communication."
+ },
+ {
+  "name": "multi-cloud-architecture",
+  "description": "Design multi-cloud architectures using a decision framework to select and integrate services across AWS, Azure, GCP, and OCI. Use when building multi-cloud systems, avoiding vendor lock-in, or leveraging best-of-breed services from multiple providers."
+ },
+ {
+  "name": "multi-reviewer-patterns",
+  "description": "Coordinate parallel code reviews across multiple quality dimensions with finding deduplication, severity calibration, and consolidated reporting. Use this skill when organizing multi-reviewer code reviews, calibrating finding severity, or consolidating review results."
+ },
+ {
+  "name": "mutation-testing",
+  "description": "Configures mewt or muton campaigns, analyzes surviving mutants, and investigates bugs exposed by testing gaps. Use when setting up mutation testing, reviewing campaign results, identifying equivalent mutants, or finding bugs from surviving mutations."
+ },
+ {
+  "name": "nextjs-app-router-patterns",
+  "description": "Master Next.js 14+ App Router with Server Components, streaming, parallel routes, and advanced data fetching. Use when building Next.js applications, implementing SSR/SSG, or optimizing React Server Components."
+ },
+ {
+  "name": "nft-standards",
+  "description": "Implement NFT standards (ERC-721, ERC-1155) with proper metadata handling, minting strategies, and marketplace integration. Use when creating NFT contracts, building NFT marketplaces, or implementing digital asset systems."
+ },
+ {
+  "name": "nodejs-backend-patterns",
+  "description": "Build production-ready Node.js backend services with Express/Fastify, implementing middleware patterns, error handling, authentication, database integration, and API design best practices. Use when creating Node.js servers, REST APIs, GraphQL backends, or microservices architectures."
+ },
+ {
+  "name": "nx-workspace-patterns",
+  "description": "Configure and optimize Nx monorepo workspaces. Use when setting up Nx, configuring project boundaries, optimizing build caching, or implementing affected commands."
+ },
+ {
+  "name": "on-call-handoff-patterns",
+  "description": "Master on-call shift handoffs with context transfer, escalation procedures, and documentation. Use this skill when transitioning on-call responsibilities between engineers and ensuring the incoming responder has full situational awareness, when writing a shift summary that captures active incidents, ongoing investigations, and recent changes, when handing off mid-incident so a fresh engineer can take over the incident commander role without losing context, when onboarding a new engineer to the on-call rotation for the first time, or when auditing and improving the quality of existing handoff processes across teams."
+ },
+ {
+  "name": "open-sourcing",
+  "description": "This skill should be used when the user asks to \"open source this project\", \"prepare this repository for public release\", \"make this repo public\", \"check open-source readiness\", \"choose a license for this project\", or \"set up release automation\" ahead of a public launch. Provides a release-readiness workflow covering secrets hygiene, licensing, documentation, CI, and language-specific packaging."
+ },
+ {
+  "name": "openapi-spec-generation",
+  "description": "Generate and maintain OpenAPI 3.1 specifications from code, design-first specs, and validation patterns. Use when creating API documentation, generating SDKs, or ensuring API contract compliance."
+ },
+ {
+  "name": "panel-review",
+  "description": "Reviews a code target by launching a panel of specialist auditor agents and merging their reports. Use when asked to run a panel review."
+ },
+ {
+  "name": "parallel-debugging",
+  "description": "Debug complex issues using competing hypotheses with parallel investigation, evidence collection, and root cause arbitration. Use this skill when debugging bugs with multiple potential causes, performing root cause analysis, or organizing parallel investigation workflows."
+ },
+ {
+  "name": "parallel-feature-development",
+  "description": "Coordinate parallel feature development with file ownership strategies, conflict avoidance rules, and integration patterns for multi-agent implementation. Use this skill when decomposing a large feature into independent work streams, when two or more agents need to implement different layers of the same system simultaneously, when establishing file ownership to prevent merge conflicts in a shared codebase, when designing interface contracts so parallel implementers can build against each other's APIs before they are ready, or when deciding whether to use vertical slices versus horizontal layers for a full-stack feature."
+ },
+ {
+  "name": "paypal-integration",
+  "description": "Integrate PayPal payment processing with support for express checkout, subscriptions, and refund management. Use when implementing PayPal payments, processing online transactions, or building e-commerce checkout flows."
+ },
+ {
+  "name": "pci-compliance",
+  "description": "Implement PCI DSS compliance requirements for secure handling of payment card data and payment systems. Use when securing payment processing, achieving PCI compliance, or implementing payment card security measures."
+ },
+ {
+  "name": "post-patch-validation",
+  "description": "Validates security patches with reproducible baseline-versus-patched evidence, including original exploits, root-cause variants, behavior preservation, regressions, and newly introduced security failures. Use after a patch exists and before accepting, merging, or reporting it as fixed; also use when an AI-generated patch, remediation commit, pull request, or proposed upstream fix needs adversarial post-patch validation across any language."
+ },
+ {
+  "name": "postgresql-table-design",
+  "description": "Use this skill when designing or reviewing a PostgreSQL-specific schema. Covers best-practices, data types, indexing, constraints, performance patterns, and advanced features"
+ },
+ {
+  "name": "postmortem-writing",
+  "description": "Write effective blameless postmortems with root cause analysis, timelines, and action items. Use when conducting incident reviews, writing postmortem documents, or improving incident response processes."
+ },
+ {
+  "name": "pptx-deck-context",
+  "description": "Use when preparing the narrative, sources, and design context for a new editable PPTX deck."
+ },
+ {
+  "name": "pptx-quality-gates",
+  "description": "Use when validating or repairing an editable PPTX deck for geometry, accessibility, native editability, source lineage, and OOXML package integrity."
+ },
+ {
+  "name": "pptx-reference-deck-analysis",
+  "description": "Use when analyzing a reference PPTX for read-only structure, theme, typography, layout rhythm, diagnostics, derived template catalogs, or safe OOXML package inspection."
+ },
+ {
+  "name": "pptx-slide-specification",
+  "description": "Use when authoring or repairing a coordinate-explicit JSON specification for an editable PPTX deck."
+ },
+ {
+  "name": "pptx-visual-assets",
+  "description": "Use when selecting and placing approved supporting icons, images, SVGs, diagrams, or infographics in an editable PPTX deck."
+ },
+ {
+  "name": "pr-improver",
+  "description": "Runs an autonomous review-and-fix improvement loop over the current branch's changes until a PR review comes back clean, scoped mechanically to the directories the branch touched. Reviews are performed by an installed PR-review skill (default: pr-review-toolkit's review-pr). Use to fix review findings on a branch before opening or updating a pull request ('clean up this branch', 'fix this PR until review passes', 'run review-and-fix on my changes'). NOT for a one-time review — run the PR-review skill directly."
+ },
+ {
+  "name": "preference-optimization",
+  "description": "Align a fine-tuned model with preference data using DPO, ORPO, KTO, or SimPO. Use when preference pairs or thumbs-up/down feedback exist, when choosing between preference-optimization methods, or when a DPO run needs hyperparameters or debugging."
+ },
+ {
+  "name": "projection-patterns",
+  "description": "Build read models and projections from event streams. Use when implementing CQRS read sides, building materialized views, or optimizing query performance in event-sourced systems."
+ },
+ {
+  "name": "prometheus-configuration",
+  "description": "Set up Prometheus for comprehensive metric collection, storage, and monitoring of infrastructure and applications. Use when implementing metrics collection, setting up monitoring infrastructure, or configuring alerting systems."
+ },
+ {
+  "name": "prompt-engineering-patterns",
+  "description": "This skill should be used when the user asks to \"optimize a prompt\", \"improve prompt performance\", \"design a prompt template\", \"write better prompts\", \"debug prompt issues\", \"use chain-of-thought\", \"structured prompting\", \"few-shot prompting\", or wants to apply advanced prompt engineering patterns for production LLM applications."
+ },
+ {
+  "name": "property-based-testing",
+  "description": "Writes, reviews, and debugs property-based tests — Hypothesis, fast-check, proptest, jqwik, rapid, and Echidna or Medusa for Solidity invariants. Use whenever tests should cover a whole input domain instead of a hand-picked list of examples: encode/decode and serialize/deserialize pairs, parsers, canonicalizers and normalizers, validators, numeric and Decimal types, comparators and sort order, data structures, and smart-contract state invariants. Also use when adding cases to an existing @given, fast-check, or proptest suite, when judging whether existing property tests assert anything real, and when a generator has shrunk a counterexample and you need to tell a wrong property from a genuine bug. Not for coverage-guided binary fuzzing (libFuzzer, AFL), mutation-testing campaigns, static analysis, benchmarking, or end-to-end UI tests."
+ },
+ {
+  "name": "propose-security-hardening",
+  "description": "Develop evidence-backed structural and architectural security hardening proposals from vulnerability disclosures, supplied findings, incident or assessment documents, source code, or a completed Codex Security scan. Use when a user asks for systemic improvements, alternatives beyond per-finding patches, before-and-after security architecture views, engineering tradeoff analysis, or an implementation-ready plan for a selected hardening option. Also use automatically after a Codex Security scan with reportable findings when the top-level scan workflow requests final-report hardening guidance."
+ },
+ {
+  "name": "protect-mcp-setup",
+  "description": "Configure Cedar policy enforcement and Ed25519 signed receipts for Claude Code tool calls. Use when setting up projects that need cryptographic audit trails, policy-gated tool execution, or compliance-ready evidence of agent actions."
+ },
+ {
+  "name": "python-anti-patterns",
+  "description": "Use this skill when reviewing Python code for common anti-patterns to avoid. Use as a checklist when reviewing code, before finalizing implementations, or when debugging issues that might stem from known bad practices."
+ },
+ {
+  "name": "python-background-jobs",
+  "description": "Python background job patterns including task queues, workers, and event-driven architecture. Use when implementing async task processing, job queues, long-running operations, or decoupling work from request/response cycles."
+ },
+ {
+  "name": "python-code-style",
+  "description": "Python code style, linting, formatting, naming conventions, and documentation standards. Use when writing new code, reviewing style, configuring linters, writing docstrings, or establishing project standards."
+ },
+ {
+  "name": "python-configuration",
+  "description": "Python configuration management via environment variables and typed settings. Use when externalizing config, setting up pydantic-settings, managing secrets, or implementing environment-specific behavior."
+ },
+ {
+  "name": "python-design-patterns",
+  "description": "Python design patterns including KISS, Separation of Concerns, Single Responsibility, and composition over inheritance. Use this skill when designing a new service or component from scratch and choosing how to layer responsibilities, when refactoring a God class or monolithic function that has grown too large, when deciding whether to add a new abstraction or live with duplication, when evaluating a pull request for structural issues like tight coupling or leaking internal types, when choosing between inheritance and composition for a new class hierarchy, or when a codebase is becoming hard to test because of entangled I/O and business logic."
+ },
+ {
+  "name": "python-error-handling",
+  "description": "Python error handling patterns including input validation, exception hierarchies, and partial failure handling. Use when implementing validation logic, designing exception strategies, handling batch processing failures, or building robust APIs."
+ },
+ {
+  "name": "python-observability",
+  "description": "Python observability patterns including structured logging, metrics, and distributed tracing. Use when adding logging, implementing metrics collection, setting up tracing, or debugging production systems."
+ },
+ {
+  "name": "python-packaging",
+  "description": "Create distributable Python packages with proper project structure, setup.py/pyproject.toml, and publishing to PyPI. Use when packaging Python libraries, creating CLI tools, or distributing Python code."
+ },
+ {
+  "name": "python-performance-optimization",
+  "description": "Profile and optimize Python code using cProfile, memory profilers, and performance best practices. Use when debugging slow Python code, optimizing bottlenecks, or improving application performance."
+ },
+ {
+  "name": "python-project-structure",
+  "description": "Python project organization, module architecture, and public API design. Use when setting up new projects, organizing modules, defining public interfaces with __all__, or planning directory layouts."
+ },
+ {
+  "name": "python-resilience",
+  "description": "Python resilience patterns including automatic retries, exponential backoff, timeouts, and fault-tolerant decorators. Use when adding retry logic, implementing timeouts, building fault-tolerant services, or handling transient failures."
+ },
+ {
+  "name": "python-resource-management",
+  "description": "Python resource management with context managers, cleanup patterns, and streaming. Use when managing connections, file handles, implementing cleanup logic, or building streaming responses with accumulated state."
+ },
+ {
+  "name": "python-testing-patterns",
+  "description": "Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing Python tests, setting up test suites, or implementing testing best practices."
+ },
+ {
+  "name": "python-type-safety",
+  "description": "Python type safety with type hints, generics, protocols, and strict type checking. Use when adding type annotations, implementing generic classes, defining structural interfaces, or configuring mypy/pyright."
+ },
+ {
+  "name": "quantized-export",
+  "description": "Export a promoted fine-tuned model in the right deployment format — merged safetensors, LoRA-only, GGUF with imatrix, or FP8. Use after a checkpoint passes promotion, when choosing a quantization format for a target device, or when an exported model fails its smoke test."
+ },
+ {
+  "name": "rag-implementation",
+  "description": "Build Retrieval-Augmented Generation (RAG) systems for LLM applications with vector databases and semantic search. Use when implementing knowledge-grounded AI, building document Q&A systems, or integrating LLMs with external knowledge bases."
+ },
+ {
+  "name": "react-modernization",
+  "description": "Upgrade React applications to latest versions, migrate from class components to hooks, and adopt concurrent features. Use when modernizing React codebases, migrating to React Hooks, or upgrading to latest React versions."
+ },
+ {
+  "name": "react-native-architecture",
+  "description": "Build production React Native apps with Expo, navigation, native modules, offline sync, and cross-platform patterns. Use when developing mobile apps, implementing native integrations, or architecting React Native projects."
+ },
+ {
+  "name": "react-native-design",
+  "description": "Master React Native styling, navigation, and Reanimated animations for cross-platform mobile development. Use when building React Native apps, implementing navigation patterns, or creating performant animations."
+ },
+ {
+  "name": "react-state-management",
+  "description": "Master modern React state management with Redux Toolkit, Zustand, Jotai, and React Query. Use when setting up global state, managing server state, or choosing between state management solutions."
+ },
+ {
+  "name": "recsys-pipeline-architect",
+  "description": "Design composable recommendation, ranking, and feed pipelines using the six-stage Source→Hydrator→Filter→Scorer→Selector→SideEffect framework popularized by xAI's open-sourced X For You algorithm. Use when building any system that picks \"the top K items for a (user, context)\" — content feeds, search ranking, RAG rerankers, task prioritizers, notification triage, ad selection."
+ },
+ {
+  "name": "responsive-design",
+  "description": "Implement modern responsive layouts using container queries, fluid typography, CSS Grid, and mobile-first breakpoint strategies. Use when building adaptive interfaces, implementing fluid layouts, or creating component-level responsive behavior."
+ },
+ {
+  "name": "review-agent-setup",
+  "description": "Configure human-in-the-loop gating for AI agent review actions in Claude Code. Use when setting up a project where an agent may post PR reviews, comments, merges, or edit CI configuration, and you want a cryptographically auditable approval trail with Cedar-enforced gates."
+ },
+ {
+  "name": "review-pr",
+  "description": "Reviews the current branch's changes against its base branch as a pull request: correctness of new and modified code, test coverage for it, and documentation accuracy. Use when asked to review a branch, a diff, or a pull request."
+ },
+ {
+  "name": "review-walkthrough",
+  "description": "Generates an interactive HTML walkthrough for reviewing code changes. Use only when explicitly called."
+ },
+ {
+  "name": "risk-metrics-calculation",
+  "description": "Calculate portfolio risk metrics including VaR, CVaR, Sharpe, Sortino, and drawdown analysis. Use when measuring portfolio risk, implementing risk limits, or building risk monitoring systems."
+ },
+ {
+  "name": "rust-async-patterns",
+  "description": "Master Rust async programming with Tokio, async traits, error handling, and concurrent patterns. Use when building async Rust applications, implementing concurrent systems, or debugging async code."
+ },
+ {
+  "name": "rust-review",
+  "description": "Performs comprehensive Rust security review for safe/unsafe boundary issues, memory safety in unsafe blocks, concurrency hazards, panic-induced DoS, FFI safety, and async runtime mistakes. Use when auditing Rust crates, services, or libraries — particularly those with `unsafe`, FFI, or concurrent code."
+ },
+ {
+  "name": "saga-orchestration",
+  "description": "Implement saga patterns for distributed transactions and cross-aggregate workflows. Use this skill when implementing distributed transactions across microservices where 2PC is unavailable, designing compensating actions for failed order workflows that span inventory, payment, and shipping services, building event-driven saga coordinators for travel booking systems that must roll back hotel, flight, and car rental reservations atomically, or debugging stuck saga states in production where compensation steps never complete."
+ },
+ {
+  "name": "sarif-parsing",
+  "description": "Parses and processes SARIF files from static analysis tools like CodeQL, Semgrep, or other scanners. Triggers on \"parse sarif\", \"read scan results\", \"aggregate findings\", \"deduplicate alerts\", or \"process sarif output\". Handles filtering, deduplication, format conversion, and CI/CD integration of SARIF data. Does NOT run scans — use the Semgrep or CodeQL skills for that."
+ },
+ {
+  "name": "screen-reader-testing",
+  "description": "Test web applications with screen readers including VoiceOver, NVDA, and JAWS. Use when validating screen reader compatibility, debugging accessibility issues, or ensuring assistive technology support."
+ },
+ {
+  "name": "second-opinion",
+  "description": "Gets independent code reviews from Codex or Antigravity for uncommitted changes, branch diffs, and commits. Use when the user requests an external review, a second opinion on code, a codex review, a gemini review, an antigravity review, or /second-opinion."
+ },
+ {
+  "name": "secrets-management",
+  "description": "Implement secure secrets management for CI/CD pipelines using Vault, AWS Secrets Manager, or native platform solutions. Use when handling sensitive credentials, rotating secrets, or securing CI/CD environments."
+ },
+ {
+  "name": "secure-workflow-guide",
+  "description": "Guides through Trail of Bits' 5-step secure development workflow. Runs Slither scans, checks special features (upgradeability/ERC conformance/token integration), generates visual security diagrams, helps document security properties for fuzzing/verification, and reviews manual security areas. Use when securing a smart contract end to end rather than hunting one bug, checking a project on every check-in or before deployment, triaging a Slither report, or asking where to start on smart contract security."
+ },
+ {
+  "name": "security-diff-scan",
+  "description": "Review a pull request, commit, branch diff, or working-tree patch for security vulnerabilities."
+ },
+ {
+  "name": "security-requirement-extraction",
+  "description": "Derive security requirements from threat models and business context. Use when translating threats into actionable requirements, creating security user stories, or building security test cases."
+ },
+ {
+  "name": "service-mesh-observability",
+  "description": "Implement comprehensive observability for service meshes including distributed tracing, metrics, and visualization. Use when setting up mesh monitoring, debugging latency issues, or implementing SLOs for service communication."
+ },
+ {
+  "name": "session-guard",
+  "description": "Use when working on complex multi-step tasks, when a session is getting long (40+ tool calls), when the agent starts ignoring rules it followed earlier, when conventions drift, when output quality seems to degrade, or after any context compaction event. Prevents long-session corruption AND context compaction amnesia through behavioral self-enforcement."
+ },
+ {
+  "name": "sharp-edges",
+  "description": "Identifies error-prone APIs, dangerous configurations, and footgun designs that enable security mistakes. Use when reviewing API designs, configuration schemas, cryptographic library ergonomics, or evaluating whether code follows 'secure by default' and 'pit of success' principles. Triggers: footgun, misuse-resistant, secure defaults, API usability, dangerous configuration."
+ },
+ {
+  "name": "shellcheck-configuration",
+  "description": "Master ShellCheck static analysis configuration and usage for shell script quality. Use when setting up linting infrastructure, fixing code issues, or ensuring script portability."
+ },
+ {
+  "name": "signed-audit-trails-recipe",
+  "description": "Step-by-step cookbook for setting up cryptographically signed audit trails on Claude Code tool calls. Use when explaining, evaluating, or demonstrating the pattern before committing to the protect-mcp runtime hooks. Covers Cedar policy, Ed25519 receipts, offline verification, tamper detection, CI/CD integration, and SLSA composition."
+ },
+ {
+  "name": "similarity-search-patterns",
+  "description": "Implement efficient similarity search with vector databases. Use when building semantic search, implementing nearest neighbor queries, or optimizing retrieval performance."
+ },
+ {
+  "name": "skill-improver",
+  "description": "Runs an autonomous review-and-fix improvement loop over a Claude Code skill until a review comes back clean, with a cross-round findings ledger, escalation when fixes stop converging, and a mechanical scope guard. Reviews are performed by the plugin-dev skill-reviewer agent. Use to fix skill quality issues, iteratively refine a skill, or resume a loop after an escalation ('fix my skill', 'improve this skill until it passes review', 'skill improvement loop'). NOT for a one-time review — use the plugin-dev skill-reviewer agent directly."
+ },
+ {
+  "name": "slicing-code-context",
+  "description": "Selects bounded, graph-informed source slices with Trailmark and delegates focused code analysis or patch-proposal work to a smaller subagent. Use when offloading function-, class-, caller-, callee-, call-path-, entrypoint-, or line-focused code tasks to constrained or locally hosted models without exposing the full repository."
+ },
+ {
+  "name": "slo-implementation",
+  "description": "Define and implement Service Level Indicators (SLIs) and Service Level Objectives (SLOs) with error budgets and alerting. Use when establishing reliability targets, implementing SRE practices, or measuring service performance."
+ },
+ {
+  "name": "social-publishing",
+  "description": "Schedule and publish social media posts across 13 platforms (X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, Pinterest) via the SocialClaw API. Use when the user wants to publish, schedule, or manage social media content programmatically. Requires SOCIALCLAW_API_KEY."
+ },
+ {
+  "name": "spark-environment-setup",
+  "description": "Set up a working ML training/inference environment on NVIDIA DGX Spark (GB10, aarch64, CUDA 13). Use when installing PyTorch/Unsloth/TRL/vLLM on DGX Spark, hitting libcudart or wheel-ABI errors on aarch64, or choosing between NGC containers and bare pip installs."
+ },
+ {
+  "name": "spark-memory-thermal-ops",
+  "description": "Manage unified memory and thermals during long-running ML jobs on NVIDIA DGX Spark. Use when planning memory headroom for a training run on GB10, when a job OOMs on unified memory, or when monitoring temperature and power during multi-hour training."
+ },
+ {
+  "name": "spark-optimization",
+  "description": "Optimize Apache Spark jobs with partitioning, caching, shuffle optimization, and memory tuning. Use when improving Spark performance, debugging slow jobs, or scaling data processing pipelines."
+ },
+ {
+  "name": "spark-training-gotchas",
+  "description": "Preflight and diagnose the ten known failure modes for ML training on NVIDIA DGX Spark. Use when a training run on DGX Spark fails to start, OOMs below the 128GB limit, slows down mid-run, or before any multi-hour training job on GB10."
+ },
+ {
+  "name": "spec-to-code-compliance",
+  "description": "Check code against the documentation that specifies it - which requirements hold, which the code contradicts, which are absent, and what the code does that no document mentions. Use when comparing an implementation against a whitepaper, protocol spec, or design document."
+ },
+ {
+  "name": "sql-optimization-patterns",
+  "description": "Master SQL query optimization, indexing strategies, and EXPLAIN analysis to dramatically improve database performance and eliminate slow queries. Use when debugging slow queries, designing database schemas, or optimizing application performance."
+ },
+ {
+  "name": "startup-financial-modeling",
+  "description": "Build comprehensive 3-5 year financial models with revenue projections, cost structures, cash flow analysis, and scenario planning for early-stage startups. Use this skill when creating financial projections, calculating burn rate or runway, modeling fundraising scenarios, or preparing investor-ready financials for a seed or Series A raise."
+ },
+ {
+  "name": "startup-metrics-framework",
+  "description": "Track, calculate, and optimize key performance metrics for SaaS, marketplace, consumer, and B2B startups from seed through Series A, including unit economics, growth efficiency, and cash management. Use this skill when defining a metrics framework, calculating CAC/LTV/burn multiple, benchmarking business health, or preparing metrics dashboards for investors or board reporting."
+ },
+ {
+  "name": "stripe-integration",
+  "description": "Implement Stripe payment processing for robust, PCI-compliant payment flows including checkout, subscriptions, and webhooks. Use when integrating Stripe payments, building subscription systems, or implementing secure checkout flows."
+ },
+ {
+  "name": "superself",
+  "description": "Use when a project keeps its state in Superself (a `<!-- superself:begin` block in AGENTS.md or CLAUDE.md, or `self setup` resolves the directory to a registered project): read `self context` at session start, attach work to a work unit, report with evidence, and record confirmed decisions so the next session picks up where this one left off."
+ },
+ {
+  "name": "tailwind-design-system",
+  "description": "Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsive patterns. Use when creating component libraries, implementing design systems, or standardizing UI patterns."
+ },
+ {
+  "name": "task-coordination-strategies",
+  "description": "Decompose complex tasks, design dependency graphs, and coordinate multi-agent work with proper task descriptions and workload balancing. Use this skill when breaking down work for agent teams, managing task dependencies, or monitoring team progress."
+ },
+ {
+  "name": "team-communication-protocols",
+  "description": "Structured messaging protocols for agent team communication including message type selection, plan approval, shutdown procedures, and anti-patterns to avoid. Use this skill when establishing communication norms for a newly spawned team, when deciding whether to send a direct message or a broadcast, when a team-lead needs to review and approve an implementer's plan before work begins, when orchestrating a graceful team shutdown after all tasks are complete, or when debugging why teammates are not coordinating correctly at integration points."
+ },
+ {
+  "name": "team-composition-analysis",
+  "description": "Design optimal team structures, hiring plans, compensation strategies, and equity allocation for early-stage startups from pre-seed through Series A. Use this skill when planning headcount, determining which roles to hire next, setting compensation or equity ranges, designing org structure, or building a hiring budget aligned to funding milestones."
+ },
+ {
+  "name": "team-composition-patterns",
+  "description": "Design optimal agent team compositions with sizing heuristics, preset configurations, and agent type selection. Use this skill when deciding how many agents to spawn for a task, when choosing between a review team versus a feature team versus a debug team, when selecting the correct subagent_type for each role to ensure agents have the tools they need, when configuring display modes (tmux, iTerm2, in-process) for a CI or local environment, or when building a custom team composition for a non-standard workflow such as a migration or security audit."
+ },
+ {
+  "name": "temporal-python-testing",
+  "description": "Test Temporal workflows with pytest, time-skipping, and mocking strategies. Covers unit testing, integration testing, replay testing, and local development setup. Use when implementing Temporal workflow tests or debugging test failures."
+ },
+ {
+  "name": "terraform-module-library",
+  "description": "Build reusable Terraform modules for AWS, Azure, GCP, and OCI infrastructure following infrastructure-as-code best practices. Use when creating infrastructure modules, standardizing cloud provisioning, or implementing reusable IaC components."
+ },
+ {
+  "name": "testing-handbook-generator",
+  "description": "Generates Claude Code skills from the Trail of Bits Testing Handbook (appsec.guide), analyzing handbook pages and emitting SKILL.md files with the structure each skill type requires. Use when creating or refreshing a skill from handbook content, or when the user names the testing handbook or appsec.guide. Not for answering security testing questions — the generated skills cover those."
+ },
+ {
+  "name": "threat-mitigation-mapping",
+  "description": "Map identified threats to appropriate security controls and mitigations. Use when prioritizing security investments, creating remediation plans, or validating control effectiveness."
+ },
+ {
+  "name": "token-integration-analyzer",
+  "description": "Token integration and implementation analyzer based on Trail of Bits' token integration checklist. Analyzes token implementations for ERC20/ERC721 conformity, checks for 20+ weird token patterns, assesses contract composition and owner privileges, performs on-chain scarcity analysis, and evaluates how protocols handle non-standard tokens. Use when integrating or accepting arbitrary ERC20/ERC721 tokens, auditing a token implementation for standards conformity, or assessing risk from weird tokens such as fee-on-transfer, rebasing, missing return values, or blocklists."
+ },
+ {
+  "name": "trace-to-training-data",
+  "description": "Convert evaluation traces and production logs into SFT examples and preference pairs. Use when graded traces or failure examples exist and need to become training data, when applying rejection sampling to model outputs, or when building DPO pairs from passing and failing runs."
+ },
+ {
+  "name": "track-findings",
+  "description": "Track validated Codex Security findings in Linear, Jira, GitHub issues, or draft GitHub security advisories. Supports issue batches, duplicate checks, and reviewed writes. Do not use for scans or fixes."
+ },
+ {
+  "name": "track-management",
+  "description": "Use this skill when creating, managing, or working with Conductor tracks - the logical work units for features, bugs, and refactors. Applies to spec.md, plan.md, and track lifecycle operations."
+ },
+ {
+  "name": "trailmark",
+  "description": "Builds and queries multi-language source and binary code graphs for security analysis. Includes pre-analysis passes for blast radius, taint propagation, privilege boundaries, entry point enumeration, proxy/unresolved-call tracking, type/reference queries, structural traversal, graph diffs, audit augmentation, declared cross-language/FFI/external links via `.trailmark/links.toml`, and SQL schema graphs. Use when analyzing call paths, mapping attack surface, finding complexity hotspots, enumerating entry points, tracing taint propagation, measuring blast radius, importing SARIF/weAudit/binary findings, linking source graphs across language or RPC boundaries, or building a code graph for audit prioritization. Feature-gate version-specific Trailmark APIs before using them; prefer `trailmark.parse.detect_languages()` or `--language auto` when the target language is unknown or polyglot."
+ },
+ {
+  "name": "trailmark-finding-triage",
+  "description": "Performs graph-assisted triage of a single security finding, SARIF result, weAudit annotation, suspicious function, or report excerpt using Trailmark reachability, entrypoint paths, taint, privilege-boundary, blast-radius, caller/callee, and neighborhood evidence. Use when deciding whether one candidate issue is reachable, prioritizing a finding before PoC work, preparing evidence for exploit validation, or checking whether a static-analysis result is actionable."
+ },
+ {
+  "name": "trailmark-review-gate",
+  "description": "Runs a Trailmark structural review gate over a branch, pull request, fix commit, release diff, or git ref range to detect new entrypoints, new tainted paths, removed validation or authorization calls, privilege-boundary drift, blast-radius growth, complexity growth, and newly reachable sensitive sinks. Use when reviewing a PR, branch, remediation commit, or release diff where graph-level security regressions should be checked before merge."
+ },
+ {
+  "name": "trailmark-structural",
+  "description": "Runs full Trailmark structural analysis by building a graph, running `preanalysis()`, and reporting hotspots, taint, blast radius, privilege boundaries, attack surface, and version-gated Trailmark 0.4+/0.5+ data such as proxy counts, subgraph edges, type/reference summaries, and entrypoint attributes. Use when vivisect needs detailed structural data for a target. Triggers: structural analysis, blast radius, taint analysis, complexity hotspots, proxy nodes, type references."
+ },
+ {
+  "name": "trailmark-summary",
+  "description": "Runs a Trailmark summary analysis on a codebase. Returns auto-detected languages, entry point count, and dependency list. Use when vivisect or galvanize needs a quick structural overview. Triggers: trailmark summary, code summary, structural overview."
+ },
+ {
+  "name": "trailmark-variant-neighborhood",
+  "description": "Expands one confirmed or suspected vulnerability into a Trailmark graph neighborhood of variant candidates by finding sibling functions, shared callers and callees, common sensitive sinks, common entrypoint paths, interface implementations, override relationships, type/reference neighbors, and structurally similar nodes. Use after one issue is found to seed variant-analysis, semgrep-rule-creator, static-analysis, or manual review with graph-derived candidate locations."
+ },
+ {
+  "name": "triage-finding",
+  "description": "Triage supplied or imported security findings against a repository using its security policy and static code evidence. Accepts scanner reports, advisories, GitHub findings, and Jira or Linear tickets. Do not use for discovery, duplicate triage, runtime validation, or fixes."
+ },
+ {
+  "name": "turborepo-caching",
+  "description": "Configure Turborepo for efficient monorepo builds with local and remote caching. Use when setting up Turborepo, optimizing build pipelines, or implementing distributed caching."
+ },
+ {
+  "name": "typescript-advanced-types",
+  "description": "Master TypeScript's advanced type system including generics, conditional types, mapped types, template literals, and utility types for building type-safe applications. Use when implementing complex type logic, creating reusable type utilities, or ensuring compile-time type safety in TypeScript projects."
+ },
+ {
+  "name": "unity-ecs-patterns",
+  "description": "Master Unity ECS (Entity Component System) with DOTS, Jobs, and Burst for high-performance game development. Use when building data-oriented games, optimizing performance, or working with large entity counts."
+ },
+ {
+  "name": "uv-package-manager",
+  "description": "Master the uv package manager for fast Python dependency management, virtual environments, and modern Python project workflows. Use when setting up Python projects, managing dependencies, or optimizing Python development workflows with uv."
+ },
+ {
+  "name": "validation",
+  "description": "Use when Codex is already in the validation phase of a security scan or the user explicitly asks to determine whether one or more candidate security findings are valid. Do not use as the primary trigger for full PR, commit, branch, patch, or repository scans."
+ },
+ {
+  "name": "variant-analysis",
+  "description": "Hunts for the other instances of a bug already found — the variants of one root cause across a codebase. Use immediately after a vulnerability, logic bug, or bad pattern turns up in a specific file and the question becomes where else it occurs, including the bare conversational form (\"are there others like this?\", \"is this the same bug?\"). Also for generalizing one known instance into a CodeQL or Semgrep query for its whole pattern family, and for triaging a set of look-alike candidates against a known root cause. Not for initial discovery with no bug in hand."
+ },
+ {
+  "name": "vector-forge",
+  "description": "Mutation-driven test vector generation. Finds implementations of a cryptographic algorithm or protocol, runs mutation testing to identify escaped mutants, then generates new test vectors that deliberately exercise the uncovered code paths. Compares before/after mutation kill rates to prove vector effectiveness. Use when generating cryptographic test vectors, measuring Wycheproof coverage gaps, finding escaped mutants via mutation testing, creating cross-implementation test suites, or improving test vector coverage for crypto primitives."
+ },
+ {
+  "name": "vector-index-tuning",
+  "description": "Optimize vector index performance for latency, recall, and memory. Use when tuning HNSW parameters, selecting quantization strategies, or scaling vector search infrastructure."
+ },
+ {
+  "name": "verify-fix",
+  "description": "Use only when the user explicitly requests verification that a security fix remediates a reported vulnerability. Do not invoke automatically while implementing fixes, reviewing ordinary code changes, or running tests. Do not use for non-security fixes, candidate finding validation, or full repository scans."
+ },
+ {
+  "name": "vision-sft",
+  "description": "Fine-tune vision-language models (VLMs) with supervised learning on image+text data. Use when adapting a VLM to a visual domain or task, configuring frozen-vision-tower LoRA, or debugging a VLM fine-tune that trains without learning."
+ },
+ {
+  "name": "visual-design-foundations",
+  "description": "Apply typography, color theory, spacing systems, and iconography principles to create cohesive visual designs. Use when establishing design tokens, building style guides, or improving visual hierarchy and consistency."
+ },
+ {
+  "name": "visual-edit-precision",
+  "description": "Use when making UI/frontend changes guided by visual context, when the user selects elements visually, draws annotations, or provides screenshots alongside change requests. Also use when editing components where spatial context (element identity, DOM references, layout data) supplements text instructions."
+ },
+ {
+  "name": "wcag-audit-patterns",
+  "description": "Conduct WCAG 2.2 accessibility audits with automated testing, manual verification, and remediation guidance. Use when auditing websites for accessibility, fixing WCAG violations, or implementing accessible design patterns."
+ },
+ {
+  "name": "web-component-design",
+  "description": "Master React, Vue, and Svelte component patterns including CSS-in-JS, composition strategies, and reusable component architecture. Use when building UI component libraries, designing component APIs, or implementing frontend design systems."
+ },
+ {
+  "name": "workflow-orchestration-patterns",
+  "description": "Design durable workflows with Temporal for distributed systems. Covers workflow vs activity separation, saga patterns, state management, and determinism constraints. Use when building long-running processes, distributed transactions, or microservice orchestration."
+ },
+ {
+  "name": "workflow-patterns",
+  "description": "Use this skill when implementing tasks according to Conductor's TDD workflow, handling phase checkpoints, managing git commits for tasks, or understanding the verification protocol."
+ },
+ {
+  "name": "writing-lean-proofs",
+  "description": "Writes and reviews structured Lean 4 proofs and designs Lean libraries following Mathlib conventions. Use when proving theorems in Lean, formalizing mathematics or specifications in Lean 4, defining new types or definitions in a Lean library, reviewing Lean proofs for readability and maintainability, refactoring long tactic proofs into lemmas, filling in sorry placeholders in a Lean development, setting up CI or linters for a Lean project, diagnosing slow proofs or maxHeartbeats timeouts, or writing custom tactics, macros, or linters."
+ },
+ {
+  "name": "wycheproof",
+  "description": "Validates cryptographic implementations against Project Wycheproof's test vectors, which encode known attacks and edge cases across AES, RSA, ECDSA, ECDH, and more. Covers loading test vectors, mapping result flags onto pass and fail expectations, and reading a failure. Use when testing a crypto implementation against known attacks, checking a library against standard test vectors, or investigating why two implementations disagree on the same input."
+ },
+ {
+  "name": "zeroize-audit",
+  "description": "Detects missing zeroization of sensitive data in source code and identifies zeroization removed by compiler optimizations, with assembly-level analysis, and control-flow verification. Use for auditing C/C++/Rust code handling secrets, keys, passwords, or other sensitive data."
+ },
+ {
+  "name": "active-scan",
+  "description": "主动端口与服务扫描（nmap/masscan），严格遵守授权范围",
+  "whenToUse": "需要确认资产存活与开放端口时"
+ },
+ {
+  "name": "asset-correlation",
+  "description": "资产关联：域名↔IP↔C 段↔证书↔服务的图谱化",
+  "whenToUse": "信息收集阶段性收口，需要形成资产关系视图时"
+ },
+ {
+  "name": "browser-automation",
+  "description": "无依赖驱动 Chrome/Chromium 抓取 JS 渲染页面、截图、执行 JS、抓接口清单（headless 兜底 + playwright-cli）",
+  "whenToUse": "需要渲染 SPA / 取 JS 生成的内容 / 截图留证 / 批量抓页面时（Kimi 扩展不可用时首选）"
+ },
+ {
+  "name": "chisel-tunnel",
+  "description": "chisel 隧道：HTTP/WebSocket 封装的多路复用隧道，最易穿透出网限制与反向代理",
+  "whenToUse": "suo5 不适用（非 WebShell 入口）、目标只能出 HTTP、需要端口转发或稳定 SOCKS 时"
+ },
+ {
+  "name": "cn-proxy-pool",
+  "description": "国内免费 HTTP/SOCKS5 代理池：抓取、验活、按需轮换；只用命令级代理参数，绝不改动本机网络与代理配置",
+  "whenToUse": "目标有 WAF/封 IP 风险，或需要高频请求（接口爆破、目录扫描、口令喷洒）时"
+ },
+ {
+  "name": "credential-attack",
+  "description": "凭据攻击：在线弱口令爆破（hydra）与离线哈希破解（hashcat/john），覆盖 SSH/FTP/RDP/SMB/数据库/Web 后台",
+  "whenToUse": "发现登录入口（Web 后台/SSH/FTP/RDP/SMB/MySQL/MSSQL/Redis）需要试口令；或已拿到哈希/密文需要还原明文"
+ },
+ {
+  "name": "dir-bruteforce",
+  "description": "目录与文件爆破：后台入口、备份文件、配置泄露、源码与版本库暴露（ffuf/feroxbuster/dirsearch/gobuster）",
+  "whenToUse": "已确认 Web 存活但指纹无直接 Nday 线索；需要找后台入口、备份、配置、源码、上传点等隐藏路径"
+ },
+ {
+  "name": "fofa-recon",
+  "description": "用 FOFA API 批量测绘靶标资产（域名/IP/端口/标题/指纹）；内置限速客户端，严格单线程 + 最小间隔 + 退避重试，避免触发 45012",
+  "whenToUse": "信息收集阶段需要快速铺开某单位/域名的互联网资产面时"
+ },
+ {
+  "name": "frp-tunnel",
+  "description": "frp 内网穿透：在自有 VPS 上跑 frps，在目标上跑 frpc，得到稳定 socks5 与端口映射",
+  "whenToUse": "已有命令执行/RCE 且目标可出网；需要长期稳定隧道、把内网端口映射给用户直接访问时"
+ },
+ {
+  "name": "fscan-intranet",
+  "description": "fscan v2.2.1 内网综合扫描：存活探测、端口/服务识别、28 类弱口令爆破、未授权访问与高危漏洞（MS17-010/SMBGhost）、Redis 利用与 SOCKS5 隧道",
+  "whenToUse": "进入内网（跳板机/WebShell/socks5 隧道）后快速铺开资产面、找弱口令与未授权、把可达性变成可打点"
+ },
+ {
+  "name": "gogo-intranet",
+  "description": "gogo v2.15.0 高性能内网扫描引擎：智能/超智能模式、主动+被动指纹、关键信息提取（title/cert/JWT/邮箱/身份证）、nuclei 模板 POC、发包可控低噪声",
+  "whenToUse": "进入内网后对大网段（/16 /12）快速测绘、要指纹与关键信息、需要尽量少发包不被发现"
+ },
+ {
+  "name": "kimi-webbridge",
+  "description": "用月之暗面 Kimi 浏览器扩展（WebBridge）驱动用户真实 Chrome/Chromium：导航、读取页面、点击、填表、执行 JS、截图",
+  "whenToUse": "需要复用浏览器登录态访问后台/需要 JS 渲染的页面/需要真实浏览器指纹时"
+ },
+ {
+  "name": "lateral-movement",
+  "description": "内网横向与提权：Impacket 套件（PtH/PsExec/WMI/DCOM/Kerberos/凭据转储）+ enum4linux/smbclient 信息枚举",
+  "whenToUse": "已进内网，需要用已有凭据或哈希横向到其它主机、枚举域环境、dump 凭据、找域控路径"
+ },
+ {
+  "name": "nuclei-scan",
+  "description": "nuclei 模板化漏洞扫描：13,000+ 模板覆盖 CVE/暴露面/配置缺陷/默认口令，Nday 与 1day 的主力检测手段",
+  "whenToUse": "漏洞发现阶段拿到存活资产清单后，做 Nday/1day 批量检测；或已知组件版本想快速确认是否有现成模板"
+ },
+ {
+  "name": "passive-recon",
+  "description": "被动信息收集：不接触目标主机，仅使用公开数据源",
+  "whenToUse": "需要在不暴露自身的情况下收集目标资产情报时"
+ },
+ {
+  "name": "recon-pipeline",
+  "description": "ProjectDiscovery 信息收集流水线：subfinder→dnsx→naabu→httpx→katana 一键铺开域名资产面",
+  "whenToUse": "信息收集阶段拿到域名/单位名后，系统化铺开子域→解析→端口→存活→页面与接口"
+ },
+ {
+  "name": "redteam-setup",
+  "description": "首次使用引导：引导提供 FOFA_KEY 与 VPS 登录方式、验证通道可用、给出降级口径（工具链由工具箱附件按需获取）",
+  "whenToUse": "用户第一次使用红队模式时；或 redteam_preflight 报出 onboarding.incomplete / 有技能 broken 时；或用户说\"环境没配好\"\"工具装一下"
+ },
+ {
+  "name": "shell-handler",
+  "description": "反弹 Shell 与载荷投递：VPS 上起 MSF/nc/socat 监听接收 shell，或从目标主动拉取载荷落地",
+  "whenToUse": "需要 RCE/命令执行回连、投递后续载荷、把一次性命令执行变成可交互会话时"
+ },
+ {
+  "name": "suo5-tunnel",
+  "description": "用 suo5 通过 WebShell/HTTP 建立 SOCKS5 隧道，把内网流量代理出来（内网突破核心工具）",
+  "whenToUse": "已拿到一台机器（WebShell/RCE）需要进入内网扫描与横向时"
+ },
+ {
+  "name": "unauth-exploit",
+  "description": "未授权访问与信息泄露利用链：Redis/MySQL/MSSQL/ES/Docker/MongoDB 等暴露服务直取数据或写马",
+  "whenToUse": "fscan/nmap 发现暴露的数据库与中间件端口（6379/3306/1433/9200/27017/2375），或 Web 侧发现未授权接口"
+ },
+ {
+  "name": "vps-reverse-shell",
+  "description": "用自建 VPS（<你的VPS_IP>，SSH 私钥登录）做反弹 Shell 落地与中转：9000-9999 端口监听、非交互会话驱动、载荷投递、反向隧道",
+  "whenToUse": "目标无法回连本机 / 需要公网固定监听端口 / 需要长期在线跳板 / 需要让智能体自己下发命令到反弹 Shell"
+ },
+ {
+  "name": "web-fingerprint",
+  "description": "Web 服务指纹识别：框架、中间件、CMS、组件版本",
+  "whenToUse": "已发现 HTTP/HTTPS 服务，需要识别技术栈时"
+ },
+ {
+  "name": "webshell-toolkit",
+  "description": "冰蝎 / 哥斯拉 / 中国蚁剑 的启动与用法，用于上传并管理 WebShell、维持访问、操作目标服务器",
+  "whenToUse": "已获得上传点/文件写入/命令执行，需要落地并操作 WebShell 时"
+ }
+]

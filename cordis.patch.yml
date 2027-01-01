@@ -1,0 +1,7 @@
+# dsh-full-skill-pack bundle patch
+# 以独立 skill provider 方式挂载全量技能包，不往 $DSH_HOME/skills 复制任何文件。
+# 开关状态文件默认位于 $DSH_HOME/skill-packs/dsh-full-skill-pack.state.json（未设置 DSH_HOME 时用 ~/.dsh）。
+# 如需自定义位置，可在 config 下加 stateFile（填绝对路径）。
+- insert:
+    - id: dsh-full-skill-pack
+      name: dsh-full-skill-pack

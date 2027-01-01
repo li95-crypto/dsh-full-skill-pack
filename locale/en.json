@@ -1,0 +1,7 @@
+{
+    "meta":  {
+                 "title":  "Security Testing Full Skill Pack",
+                 "description":  "469 DSH skills across 8 areas: web exploitation, penetration testing recon, network/AD privilege escalation, binary exploitation, reverse engineering and fuzzing, crypto/forensics/Web3, security tool guides, red-team operations, and general development and analysis.",
+                 "detail":  "docs/DETAIL.md"
+             }
+}

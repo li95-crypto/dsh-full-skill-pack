@@ -1,0 +1,7 @@
+{
+    "meta":  {
+                 "title":  "安全检测全量技能包插件",
+                 "description":  "469 个 DSH 技能，覆盖 8 大方向：Web 漏洞利用、渗透侦察、内网/AD 提权、二进制逆向与 Fuzzing、密码/取证/Web3、安全工具说明、红队作战流程、通用开发与分析。",
+                 "detail":  "docs/DETAIL.zh.md"
+             }
+}
